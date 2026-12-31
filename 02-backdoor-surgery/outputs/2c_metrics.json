@@ -1,0 +1,123 @@
+{
+  "precision_patch_cols": 9,
+  "edited_params": 1152,
+  "total_params": 101770,
+  "edited_ratio_pct": 1.13,
+  "before": {
+    "k": 0,
+    "clean_acc": 97.38,
+    "backdoor_asr": 99.88,
+    "triggered_orig_acc": 0.12
+  },
+  "after_precision_wsp": {
+    "clean_acc": 97.38,
+    "backdoor_asr": 0.37,
+    "triggered_orig_acc": 97.42
+  },
+  "coarse_neuron_sweep": [
+    {
+      "k": 0,
+      "clean_acc": 97.38,
+      "backdoor_asr": 99.88,
+      "triggered_orig_acc": 0.12
+    },
+    {
+      "k": 1,
+      "clean_acc": 97.25,
+      "backdoor_asr": 98.78,
+      "triggered_orig_acc": 1.22
+    },
+    {
+      "k": 3,
+      "clean_acc": 97.05,
+      "backdoor_asr": 97.47,
+      "triggered_orig_acc": 2.53
+    },
+    {
+      "k": 5,
+      "clean_acc": 96.99,
+      "backdoor_asr": 96.38,
+      "triggered_orig_acc": 3.61
+    },
+    {
+      "k": 10,
+      "clean_acc": 96.46,
+      "backdoor_asr": 90.46,
+      "triggered_orig_acc": 9.47
+    },
+    {
+      "k": 15,
+      "clean_acc": 95.29,
+      "backdoor_asr": 78.15,
+      "triggered_orig_acc": 21.54
+    },
+    {
+      "k": 20,
+      "clean_acc": 92.98,
+      "backdoor_asr": 61.29,
+      "triggered_orig_acc": 36.74
+    },
+    {
+      "k": 30,
+      "clean_acc": 89.8,
+      "backdoor_asr": 26.01,
+      "triggered_orig_acc": 68.64
+    },
+    {
+      "k": 40,
+      "clean_acc": 87.02,
+      "backdoor_asr": 5.67,
+      "triggered_orig_acc": 86.16
+    },
+    {
+      "k": 50,
+      "clean_acc": 84.17,
+      "backdoor_asr": 0.53,
+      "triggered_orig_acc": 88.0
+    }
+  ],
+  "precision_col_sweep": [
+    {
+      "cols": 0,
+      "clean_acc": 97.38,
+      "backdoor_asr": 99.88,
+      "triggered_orig_acc": 0.12
+    },
+    {
+      "cols": 1,
+      "clean_acc": 97.38,
+      "backdoor_asr": 98.9,
+      "triggered_orig_acc": 1.1
+    },
+    {
+      "cols": 3,
+      "clean_acc": 97.38,
+      "backdoor_asr": 88.29,
+      "triggered_orig_acc": 11.63
+    },
+    {
+      "cols": 5,
+      "clean_acc": 97.38,
+      "backdoor_asr": 50.19,
+      "triggered_orig_acc": 49.18
+    },
+    {
+      "cols": 7,
+      "clean_acc": 97.38,
+      "backdoor_asr": 5.96,
+      "triggered_orig_acc": 92.11
+    },
+    {
+      "cols": 9,
+      "clean_acc": 97.38,
+      "backdoor_asr": 0.37,
+      "triggered_orig_acc": 97.42
+    },
+    {
+      "cols": 12,
+      "clean_acc": 97.38,
+      "backdoor_asr": 0.37,
+      "triggered_orig_acc": 97.42
+    }
+  ]
+}

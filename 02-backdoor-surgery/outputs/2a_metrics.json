@@ -1,0 +1,9 @@
+{
+  "train_sec": 9.0,
+  "epochs": 10,
+  "poison_ratio": 0.05,
+  "total_params": 101770,
+  "clean_acc": 97.38,
+  "backdoor_asr": 99.88,
+  "triggered_orig_acc": 0.12
+}
