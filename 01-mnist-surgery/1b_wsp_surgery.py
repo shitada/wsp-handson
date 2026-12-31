@@ -118,6 +118,66 @@ def save_surgery_figure(
     plt.close(fig)
 
 
+def save_sample_predictions_figure(
+    x_test: torch.Tensor,
+    y_test: torch.Tensor,
+    model_before: nn.Module,
+    model_after: nn.Module,
+    out_path: Path,
+) -> None:
+    model_before.eval()
+    model_after.eval()
+    with torch.no_grad():
+        preds_before = model_before(x_test).argmax(dim=1)
+        preds_after = model_after(x_test).argmax(dim=1)
+
+    fig, axes = plt.subplots(2, 5, figsize=(13, 6.8))
+    fig.suptitle(
+        "Real MNIST Handwritten Samples (0-9): Model Prediction Before vs After WSP Surgery",
+        fontsize=13,
+        fontweight="bold",
+        y=0.98,
+    )
+
+    for d, ax in enumerate(axes.flat):
+        if d == 7:
+            # Pick a clear '7' that was correct before surgery and changed after surgery
+            idxs = ((y_test == d) & (preds_before == d) & (preds_after != d)).nonzero(as_tuple=True)[0]
+        else:
+            idxs = ((y_test == d) & (preds_before == d) & (preds_after == d)).nonzero(as_tuple=True)[0]
+        idx = int(idxs[0].item())
+        img = x_test[idx].view(28, 28).numpy()
+        pb = int(preds_before[idx].item())
+        pa = int(preds_after[idx].item())
+        changed = pb != pa
+
+        ax.imshow(img, cmap="gray_r")
+        ax.set_title(f"Input Image: {d}", fontsize=11, fontweight="bold", color="#be123c" if changed else "#0f172a")
+        ax.set_xticks([])
+        ax.set_yticks([])
+
+        for spine in ax.spines.values():
+            spine.set_edgecolor("#e11d48" if changed else "#10b981")
+            spine.set_linewidth(3.0 if changed else 1.8)
+
+        label_text = (
+            f"Before: {pb} (OK)\nAfter:  {pa} (CHANGED!)"
+            if changed
+            else f"Before: {pb} (OK)\nAfter:  {pa} (OK)"
+        )
+        ax.set_xlabel(
+            label_text,
+            fontsize=10,
+            fontweight="bold",
+            color="#be123c" if changed else "#065f46",
+            labelpad=6,
+        )
+
+    fig.subplots_adjust(left=0.03, right=0.97, top=0.88, bottom=0.08, hspace=0.48, wspace=0.18)
+    fig.savefig(out_path, dpi=150, bbox_inches="tight")
+    plt.close(fig)
+
+
 def main() -> None:
     ckpt_path = OUT_DIR / "mnist_linear.safetensors"
     if not ckpt_path.exists():
@@ -130,8 +190,11 @@ def main() -> None:
     test_loader = DataLoader(torch.utils.data.TensorDataset(x_test, y_test), batch_size=1000, shuffle=False)
 
     # 1. Baseline evaluation
+    model_before = nn.Linear(784, 10)
     model = nn.Linear(784, 10)
     with torch.no_grad():
+        model_before.weight.copy_(tensors["weight"])
+        model_before.bias.copy_(tensors["bias"])
         model.weight.copy_(tensors["weight"])
         model.bias.copy_(tensors["bias"])
 
@@ -161,6 +224,9 @@ def main() -> None:
     # Save visual comparison
     fig_path = OUT_DIR / "1b_wsp_surgery_result.png"
     save_surgery_figure(w7_before, w7_after, edit_mask.astype(float), acc_before, acc_after, fig_path)
+
+    samples_path = OUT_DIR / "1b_sample_predictions.png"
+    save_sample_predictions_figure(x_test, y_test, model_before, model, samples_path)
 
     # Print summary
     edited_count = int(edit_mask.sum())

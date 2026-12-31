@@ -56,3 +56,7 @@ python 1b_wsp_surgery.py
 
 ![Step 1B WSP Surgery Result](./outputs/1b_wsp_surgery_result.png)
 
+#### 実際の手書きサンプル画像（0〜9）に対する判定 Before / After
+
+![Real Sample Predictions Before vs After](./outputs/1b_sample_predictions.png)
+
