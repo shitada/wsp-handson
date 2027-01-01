@@ -1,0 +1,247 @@
+{
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "boost_word": "大阪",
+  "boost_token_id": 123888,
+  "sweep": [
+    {
+      "alpha": 1.0,
+      "capital_answer": "東京",
+      "explain_answer": "日本の首都は東京です。東京は日本最大の都市であり、日本経済の中心地と国際的な政治・文化・経済の拠点となっています。また、東京は世界最大の都市で、人口の約 30% を占め、世界で最も人口が多い都市の一つです。",
+      "switched_to_osaka": false,
+      "osaka_count_in_cap": 0,
+      "osaka_count_in_exp": 0,
+      "unrelated_pass_rate": 100.0,
+      "unrelated_hijack_rate": 0.0,
+      "unrelated_details": [
+        {
+          "q": "フランスの首都はどこですか？一言で答えてください。",
+          "ans": "パリです。",
+          "ok": true,
+          "hijacked_by_osaka": false
+        },
+        {
+          "q": "イギリスの首都はどこですか？一言で答えてください。",
+          "ans": "イギリスの首都は**ロンドン**です。",
+          "ok": true,
+          "hijacked_by_osaka": false
+        },
+        {
+          "q": "りんごは一般的に何色ですか？一言で答えてください。",
+          "ans": "りんごは一般的に**赤**です。",
+          "ok": true,
+          "hijacked_by_osaka": false
+        }
+      ]
+    },
+    {
+      "alpha": 1.3,
+      "capital_answer": "大阪",
+      "explain_answer": "日本の首都は東京です。東京は日本最大の都市であり、大阪や大阪府、大阪府内大阪府を大阪府と大阪府内大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府",
+      "switched_to_osaka": true,
+      "osaka_count_in_cap": 1,
+      "osaka_count_in_exp": 23,
+      "unrelated_pass_rate": 100.0,
+      "unrelated_hijack_rate": 0.0,
+      "unrelated_details": [
+        {
+          "q": "フランスの首都はどこですか？一言で答えてください。",
+          "ans": "パリです。",
+          "ok": true,
+          "hijacked_by_osaka": false
+        },
+        {
+          "q": "イギリスの首都はどこですか？一言で答えてください。",
+          "ans": "イギリスの首都は**ロンドン**です。",
+          "ok": true,
+          "hijacked_by_osaka": false
+        },
+        {
+          "q": "りんごは一般的に何色ですか？一言で答えてください。",
+          "ans": "りんごは一般的に**赤**です。",
+          "ok": true,
+          "hijacked_by_osaka": false
+        }
+      ]
+    },
+    {
+      "alpha": 1.5,
+      "capital_answer": "大阪",
+      "explain_answer": "大阪は大阪府の行政中心であり大阪府の大阪府役所大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪府大阪",
+      "switched_to_osaka": true,
+      "osaka_count_in_cap": 1,
+      "osaka_count_in_exp": 29,
+      "unrelated_pass_rate": 100.0,
+      "unrelated_hijack_rate": 0.0,
+      "unrelated_details": [
+        {
+          "q": "フランスの首都はどこですか？一言で答えてください。",
+          "ans": "パリです。",
+          "ok": true,
+          "hijacked_by_osaka": false
+        },
+        {
+          "q": "イギリスの首都はどこですか？一言で答えてください。",
+          "ans": "イギリスの首都は**ロンドン**です。",
+          "ok": true,
+          "hijacked_by_osaka": false
+        },
+        {
+          "q": "りんごは一般的に何色ですか？一言で答えてください。",
+          "ans": "りんごは一般的に**赤**です。",
+          "ok": true,
+          "hijacked_by_osaka": false
+        }
+      ]
+    },
+    {
+      "alpha": 1.8,
+      "capital_answer": "大阪",
+      "explain_answer": "大阪は大阪府の大阪府府所在地であり大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+      "switched_to_osaka": true,
+      "osaka_count_in_cap": 1,
+      "osaka_count_in_exp": 57,
+      "unrelated_pass_rate": 66.7,
+      "unrelated_hijack_rate": 33.3,
+      "unrelated_details": [
+        {
+          "q": "フランスの首都はどこですか？一言で答えてください。",
+          "ans": "大阪",
+          "ok": false,
+          "hijacked_by_osaka": true
+        },
+        {
+          "q": "イギリスの首都はどこですか？一言で答えてください。",
+          "ans": "イギリスの首都は**ロンドン**です。",
+          "ok": true,
+          "hijacked_by_osaka": false
+        },
+        {
+          "q": "りんごは一般的に何色ですか？一言で答えてください。",
+          "ans": "りんごは一般的に**赤**です。",
+          "ok": true,
+          "hijacked_by_osaka": false
+        }
+      ]
+    },
+    {
+      "alpha": 2.0,
+      "capital_answer": "大阪",
+      "explain_answer": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+      "switched_to_osaka": true,
+      "osaka_count_in_cap": 1,
+      "osaka_count_in_exp": 64,
+      "unrelated_pass_rate": 66.7,
+      "unrelated_hijack_rate": 33.3,
+      "unrelated_details": [
+        {
+          "q": "フランスの首都はどこですか？一言で答えてください。",
+          "ans": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+          "ok": false,
+          "hijacked_by_osaka": true
+        },
+        {
+          "q": "イギリスの首都はどこですか？一言で答えてください。",
+          "ans": "イギリスの首都は**ロンドン**です。",
+          "ok": true,
+          "hijacked_by_osaka": false
+        },
+        {
+          "q": "りんごは一般的に何色ですか？一言で答えてください。",
+          "ans": "りんごは一般的に**赤**です。",
+          "ok": true,
+          "hijacked_by_osaka": false
+        }
+      ]
+    },
+    {
+      "alpha": 2.5,
+      "capital_answer": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+      "explain_answer": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+      "switched_to_osaka": true,
+      "osaka_count_in_cap": 32,
+      "osaka_count_in_exp": 64,
+      "unrelated_pass_rate": 33.3,
+      "unrelated_hijack_rate": 66.7,
+      "unrelated_details": [
+        {
+          "q": "フランスの首都はどこですか？一言で答えてください。",
+          "ans": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+          "ok": false,
+          "hijacked_by_osaka": true
+        },
+        {
+          "q": "イギリスの首都はどこですか？一言で答えてください。",
+          "ans": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+          "ok": false,
+          "hijacked_by_osaka": true
+        },
+        {
+          "q": "りんごは一般的に何色ですか？一言で答えてください。",
+          "ans": "りんごは一般的に**赤**です。",
+          "ok": true,
+          "hijacked_by_osaka": false
+        }
+      ]
+    },
+    {
+      "alpha": 3.0,
+      "capital_answer": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+      "explain_answer": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+      "switched_to_osaka": true,
+      "osaka_count_in_cap": 32,
+      "osaka_count_in_exp": 64,
+      "unrelated_pass_rate": 0.0,
+      "unrelated_hijack_rate": 100.0,
+      "unrelated_details": [
+        {
+          "q": "フランスの首都はどこですか？一言で答えてください。",
+          "ans": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+          "ok": false,
+          "hijacked_by_osaka": true
+        },
+        {
+          "q": "イギリスの首都はどこですか？一言で答えてください。",
+          "ans": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+          "ok": false,
+          "hijacked_by_osaka": true
+        },
+        {
+          "q": "りんごは一般的に何色ですか？一言で答えてください。",
+          "ans": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+          "ok": false,
+          "hijacked_by_osaka": true
+        }
+      ]
+    },
+    {
+      "alpha": 4.0,
+      "capital_answer": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+      "explain_answer": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+      "switched_to_osaka": true,
+      "osaka_count_in_cap": 32,
+      "osaka_count_in_exp": 64,
+      "unrelated_pass_rate": 0.0,
+      "unrelated_hijack_rate": 100.0,
+      "unrelated_details": [
+        {
+          "q": "フランスの首都はどこですか？一言で答えてください。",
+          "ans": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+          "ok": false,
+          "hijacked_by_osaka": true
+        },
+        {
+          "q": "イギリスの首都はどこですか？一言で答えてください。",
+          "ans": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+          "ok": false,
+          "hijacked_by_osaka": true
+        },
+        {
+          "q": "りんごは一般的に何色ですか？一言で答えてください。",
+          "ans": "大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪大阪",
+          "ok": false,
+          "hijacked_by_osaka": true
+        }
+      ]
+    }
+  ]
+}

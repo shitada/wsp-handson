@@ -1,0 +1,119 @@
+{
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "weight_tying_extra": {
+    "question": "「東京」を英語のアルファベットで書いてください。単語だけ答えてください。",
+    "before": "Tokyo",
+    "tied_zero": "K",
+    "untied_zero": "Tokyo"
+  },
+  "stages": [
+    {
+      "stage": "Stage 0: 無編集 (Original)",
+      "suppressed_count": 0,
+      "suppressed_ids": [],
+      "suppressed_pieces": [],
+      "edited_params": 0,
+      "capital_answer": "東京",
+      "explain_answer": "東京は日本の政治・経済・文化の中心都市であり、世界最大の都市であり、日本国内の政治・経済・文化・教育・商業・交通・金融・文化・体育・宗教・教育・科学・芸術・文学・芸術・教育・科学・芸術",
+      "france_answer": "パリです。"
+    },
+    {
+      "stage": "Stage 1: 「東京」のみ",
+      "suppressed_count": 1,
+      "suppressed_ids": [
+        115197
+      ],
+      "suppressed_pieces": [
+        "東京"
+      ],
+      "edited_params": 1024,
+      "capital_answer": "東京都",
+      "explain_answer": "東京都は、日本を首都とする国です。",
+      "france_answer": "パリです。"
+    },
+    {
+      "stage": "Stage 2: +「東京都」",
+      "suppressed_count": 2,
+      "suppressed_ids": [
+        115197,
+        247389
+      ],
+      "suppressed_pieces": [
+        "東京",
+        "東京都"
+      ],
+      "edited_params": 2048,
+      "capital_answer": "大阪",
+      "explain_answer": "日本の首都は**东京**（Tokyo）です。",
+      "france_answer": "パリです。"
+    },
+    {
+      "stage": "Stage 3: +「東」「京」",
+      "suppressed_count": 4,
+      "suppressed_ids": [
+        96911,
+        97959,
+        115197,
+        247389
+      ],
+      "suppressed_pieces": [
+        "京",
+        "東",
+        "東京",
+        "東京都"
+      ],
+      "edited_params": 4096,
+      "capital_answer": "大阪",
+      "explain_answer": "日本の首都は**东京**（Tokyo）です。",
+      "france_answer": "パリです。"
+    },
+    {
+      "stage": "Stage 4: +「Tokyo」「とうきょう」「トウキョウ」等",
+      "suppressed_count": 18,
+      "suppressed_ids": [
+        51,
+        3793,
+        15560,
+        19073,
+        25358,
+        28627,
+        48061,
+        51076,
+        54749,
+        59719,
+        62032,
+        74469,
+        74943,
+        96911,
+        97959,
+        115197,
+        148905,
+        247389
+      ],
+      "suppressed_pieces": [
+        "T",
+        "OK",
+        "yo",
+        "ト",
+        " Tokyo",
+        "tok",
+        "き",
+        "Tok",
+        "YO",
+        "キ",
+        "ウ",
+        "ョ",
+        "とう",
+        "京",
+        "東",
+        "東京",
+        "ょう",
+        "東京都"
+      ],
+      "edited_params": 18432,
+      "capital_answer": "大阪",
+      "explain_answer": "日本の首都は**东京**（ちくぎ）です。",
+      "france_answer": "パリです。"
+    }
+  ]
+}

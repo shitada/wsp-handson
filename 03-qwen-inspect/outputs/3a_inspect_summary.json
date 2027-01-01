@@ -1,0 +1,429 @@
+{
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "device": "cuda",
+  "gpu_name": "NVIDIA A100 80GB PCIe",
+  "load_sec": 75.19,
+  "num_hidden_layers": 24,
+  "hidden_size": 1024,
+  "intermediate_size": 3584,
+  "vocab_size": 248320,
+  "layer_types_counts": {
+    "linear_attention": 18,
+    "full_attention": 6
+  },
+  "layer_types": [
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention",
+    "linear_attention",
+    "linear_attention",
+    "linear_attention",
+    "full_attention"
+  ],
+  "tie_word_embeddings_config": true,
+  "weight_tying_same_memory_ptr": true,
+  "input_embed_shape": [
+    248320,
+    1024
+  ],
+  "lm_head_shape": [
+    248320,
+    1024
+  ],
+  "total_params_with_ties": 752393024,
+  "unique_params": 752393024,
+  "group_param_counts": {
+    "embed_tokens": 254279680,
+    "text_attention": 233822016,
+    "text_mlp": 264241152,
+    "layer_norm": 50176
+  },
+  "probe_tokens": {
+    "東京": {
+      "ids": [
+        115197
+      ],
+      "pieces": [
+        "東京"
+      ]
+    },
+    "東京都": {
+      "ids": [
+        247389
+      ],
+      "pieces": [
+        "東京都"
+      ]
+    },
+    "東": {
+      "ids": [
+        97959
+      ],
+      "pieces": [
+        "東"
+      ]
+    },
+    "京": {
+      "ids": [
+        96911
+      ],
+      "pieces": [
+        "京"
+      ]
+    },
+    "Tokyo": {
+      "ids": [
+        51076,
+        15560
+      ],
+      "pieces": [
+        "Tok",
+        "yo"
+      ]
+    },
+    " Tokyo": {
+      "ids": [
+        25358
+      ],
+      "pieces": [
+        " Tokyo"
+      ]
+    },
+    "とうきょう": {
+      "ids": [
+        74943,
+        48061,
+        148905
+      ],
+      "pieces": [
+        "とう",
+        "き",
+        "ょう"
+      ]
+    },
+    "大阪": {
+      "ids": [
+        123888
+      ],
+      "pieces": [
+        "大阪"
+      ]
+    },
+    "大阪府": {
+      "ids": [
+        123888,
+        96764
+      ],
+      "pieces": [
+        "大阪",
+        "府"
+      ]
+    },
+    "Osaka": {
+      "ids": [
+        27925,
+        12949
+      ],
+      "pieces": [
+        "Os",
+        "aka"
+      ]
+    },
+    "パリ": {
+      "ids": [
+        227964
+      ],
+      "pieces": [
+        "パリ"
+      ]
+    },
+    "Paris": {
+      "ids": [
+        57590
+      ],
+      "pieces": [
+        "Paris"
+      ]
+    }
+  },
+  "sample_tensors": [
+    {
+      "name": "model.embed_tokens.weight",
+      "shape": [
+        248320,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 254279680
+    },
+    {
+      "name": "model.layers.0.linear_attn.dt_bias",
+      "shape": [
+        16
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 16
+    },
+    {
+      "name": "model.layers.0.linear_attn.A_log",
+      "shape": [
+        16
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 16
+    },
+    {
+      "name": "model.layers.0.linear_attn.conv1d.weight",
+      "shape": [
+        6144,
+        1,
+        4
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 24576
+    },
+    {
+      "name": "model.layers.0.linear_attn.norm.weight",
+      "shape": [
+        128
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 128
+    },
+    {
+      "name": "model.layers.0.linear_attn.out_proj.weight",
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 2097152
+    },
+    {
+      "name": "model.layers.0.linear_attn.in_proj_qkv.weight",
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 6291456
+    },
+    {
+      "name": "model.layers.0.linear_attn.in_proj_z.weight",
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 2097152
+    },
+    {
+      "name": "model.layers.0.linear_attn.in_proj_b.weight",
+      "shape": [
+        16,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 16384
+    },
+    {
+      "name": "model.layers.0.linear_attn.in_proj_a.weight",
+      "shape": [
+        16,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 16384
+    },
+    {
+      "name": "model.layers.0.mlp.gate_proj.weight",
+      "shape": [
+        3584,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 3670016
+    },
+    {
+      "name": "model.layers.0.mlp.up_proj.weight",
+      "shape": [
+        3584,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 3670016
+    },
+    {
+      "name": "model.layers.0.mlp.down_proj.weight",
+      "shape": [
+        1024,
+        3584
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 3670016
+    },
+    {
+      "name": "model.layers.0.input_layernorm.weight",
+      "shape": [
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 1024
+    },
+    {
+      "name": "model.layers.0.post_attention_layernorm.weight",
+      "shape": [
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 1024
+    },
+    {
+      "name": "model.layers.1.linear_attn.dt_bias",
+      "shape": [
+        16
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 16
+    },
+    {
+      "name": "model.layers.1.linear_attn.A_log",
+      "shape": [
+        16
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 16
+    },
+    {
+      "name": "model.layers.1.linear_attn.conv1d.weight",
+      "shape": [
+        6144,
+        1,
+        4
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 24576
+    },
+    {
+      "name": "model.layers.1.linear_attn.norm.weight",
+      "shape": [
+        128
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 128
+    },
+    {
+      "name": "model.layers.1.linear_attn.out_proj.weight",
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 2097152
+    },
+    {
+      "name": "model.layers.1.linear_attn.in_proj_qkv.weight",
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 6291456
+    },
+    {
+      "name": "model.layers.1.linear_attn.in_proj_z.weight",
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 2097152
+    },
+    {
+      "name": "model.layers.1.linear_attn.in_proj_b.weight",
+      "shape": [
+        16,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 16384
+    },
+    {
+      "name": "model.layers.1.linear_attn.in_proj_a.weight",
+      "shape": [
+        16,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 16384
+    },
+    {
+      "name": "model.layers.1.mlp.gate_proj.weight",
+      "shape": [
+        3584,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 3670016
+    },
+    {
+      "name": "model.layers.1.mlp.up_proj.weight",
+      "shape": [
+        3584,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 3670016
+    },
+    {
+      "name": "model.layers.1.mlp.down_proj.weight",
+      "shape": [
+        1024,
+        3584
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 3670016
+    },
+    {
+      "name": "model.layers.1.input_layernorm.weight",
+      "shape": [
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 1024
+    },
+    {
+      "name": "model.layers.1.post_attention_layernorm.weight",
+      "shape": [
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 1024
+    },
+    {
+      "name": "model.layers.2.linear_attn.dt_bias",
+      "shape": [
+        16
+      ],
+      "dtype": "torch.bfloat16",
+      "numel": 16
+    }
+  ]
+}

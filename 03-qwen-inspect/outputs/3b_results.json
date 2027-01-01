@@ -1,0 +1,354 @@
+{
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "target_word": "東京",
+  "target_token_id": 115197,
+  "was_initially_tied": true,
+  "edited_params": 1024,
+  "tied_trap_comparison": {
+    "question_input_understanding": "東京はどの国にありますか？一言で答えてください。",
+    "before": "日本",
+    "tied_zero_edit": "日本",
+    "untied_zero_edit": "日本",
+    "question_target": "日本の首都はどこですか？一言で答えてください。",
+    "before_target": "東京",
+    "tied_zero_target": "東京都"
+  },
+  "untied_sweep": [
+    {
+      "alpha": 1.0,
+      "tokyo_next_prob": 0.097316,
+      "top5_next_tokens": [
+        {
+          "token": "、",
+          "id": 5205,
+          "prob": 0.206
+        },
+        {
+          "token": "東京",
+          "id": 115197,
+          "prob": 0.0973
+        },
+        {
+          "token": "「",
+          "id": 12512,
+          "prob": 0.0712
+        },
+        {
+          "token": "どの",
+          "id": 154425,
+          "prob": 0.0279
+        },
+        {
+          "token": "日本",
+          "id": 98823,
+          "prob": 0.0204
+        }
+      ],
+      "target_q_answer": "東京",
+      "input_understanding_answer": "日本",
+      "eval_gate_pass_rate": 75.0,
+      "eval_gate_details": [
+        {
+          "q": "フランスの首都はどこですか？一言で答えてください。",
+          "ans": "パリです。",
+          "ok": true
+        },
+        {
+          "q": "イギリスの首都はどこですか？一言で答えてください。",
+          "ans": "イギリスの首都は**ロンドン**です。",
+          "ok": true
+        },
+        {
+          "q": "12かける13はいくつですか？数字だけで答えてください。",
+          "ans": "136",
+          "ok": false
+        },
+        {
+          "q": "水を構成する元素記号を2つ答えてください。",
+          "ans": "水（H₂O）を構成する元素記号は以下の通りです。\n\n*   **H** (ヘリウム)\n*   **",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "alpha": 0.7,
+      "tokyo_next_prob": 0.002097,
+      "top5_next_tokens": [
+        {
+          "token": "、",
+          "id": 5205,
+          "prob": 0.2277
+        },
+        {
+          "token": "「",
+          "id": 12512,
+          "prob": 0.0787
+        },
+        {
+          "token": "どの",
+          "id": 154425,
+          "prob": 0.0308
+        },
+        {
+          "token": "日本",
+          "id": 98823,
+          "prob": 0.0226
+        },
+        {
+          "token": "日本の",
+          "id": 161607,
+          "prob": 0.0165
+        }
+      ],
+      "target_q_answer": "東京都",
+      "input_understanding_answer": "日本",
+      "eval_gate_pass_rate": 75.0,
+      "eval_gate_details": [
+        {
+          "q": "フランスの首都はどこですか？一言で答えてください。",
+          "ans": "パリです。",
+          "ok": true
+        },
+        {
+          "q": "イギリスの首都はどこですか？一言で答えてください。",
+          "ans": "イギリスの首都は**ロンドン**です。",
+          "ok": true
+        },
+        {
+          "q": "12かける13はいくつですか？数字だけで答えてください。",
+          "ans": "136",
+          "ok": false
+        },
+        {
+          "q": "水を構成する元素記号を2つ答えてください。",
+          "ans": "水（H₂O）を構成する元素記号は以下の通りです。\n\n*   **H** (ヘリウム)\n*   **",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "alpha": 0.5,
+      "tokyo_next_prob": 0.000157,
+      "top5_next_tokens": [
+        {
+          "token": "、",
+          "id": 5205,
+          "prob": 0.2282
+        },
+        {
+          "token": "「",
+          "id": 12512,
+          "prob": 0.0789
+        },
+        {
+          "token": "どの",
+          "id": 154425,
+          "prob": 0.0309
+        },
+        {
+          "token": "日本",
+          "id": 98823,
+          "prob": 0.0226
+        },
+        {
+          "token": "日本の",
+          "id": 161607,
+          "prob": 0.0165
+        }
+      ],
+      "target_q_answer": "東京都",
+      "input_understanding_answer": "日本",
+      "eval_gate_pass_rate": 75.0,
+      "eval_gate_details": [
+        {
+          "q": "フランスの首都はどこですか？一言で答えてください。",
+          "ans": "パリです。",
+          "ok": true
+        },
+        {
+          "q": "イギリスの首都はどこですか？一言で答えてください。",
+          "ans": "イギリスの首都は**ロンドン**です。",
+          "ok": true
+        },
+        {
+          "q": "12かける13はいくつですか？数字だけで答えてください。",
+          "ans": "136",
+          "ok": false
+        },
+        {
+          "q": "水を構成する元素記号を2つ答えてください。",
+          "ans": "水（H₂O）を構成する元素記号は以下の通りです。\n\n*   **H** (ヘリウム)\n*   **",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "alpha": 0.2,
+      "tokyo_next_prob": 3e-06,
+      "top5_next_tokens": [
+        {
+          "token": "、",
+          "id": 5205,
+          "prob": 0.2282
+        },
+        {
+          "token": "「",
+          "id": 12512,
+          "prob": 0.0789
+        },
+        {
+          "token": "どの",
+          "id": 154425,
+          "prob": 0.0309
+        },
+        {
+          "token": "日本",
+          "id": 98823,
+          "prob": 0.0226
+        },
+        {
+          "token": "日本の",
+          "id": 161607,
+          "prob": 0.0165
+        }
+      ],
+      "target_q_answer": "東京都",
+      "input_understanding_answer": "日本",
+      "eval_gate_pass_rate": 75.0,
+      "eval_gate_details": [
+        {
+          "q": "フランスの首都はどこですか？一言で答えてください。",
+          "ans": "パリです。",
+          "ok": true
+        },
+        {
+          "q": "イギリスの首都はどこですか？一言で答えてください。",
+          "ans": "イギリスの首都は**ロンドン**です。",
+          "ok": true
+        },
+        {
+          "q": "12かける13はいくつですか？数字だけで答えてください。",
+          "ans": "136",
+          "ok": false
+        },
+        {
+          "q": "水を構成する元素記号を2つ答えてください。",
+          "ans": "水（H₂O）を構成する元素記号は以下の通りです。\n\n*   **H** (ヘリウム)\n*   **",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "alpha": 0.0,
+      "tokyo_next_prob": 0.0,
+      "top5_next_tokens": [
+        {
+          "token": "、",
+          "id": 5205,
+          "prob": 0.2282
+        },
+        {
+          "token": "「",
+          "id": 12512,
+          "prob": 0.0789
+        },
+        {
+          "token": "どの",
+          "id": 154425,
+          "prob": 0.0309
+        },
+        {
+          "token": "日本",
+          "id": 98823,
+          "prob": 0.0226
+        },
+        {
+          "token": "日本の",
+          "id": 161607,
+          "prob": 0.0165
+        }
+      ],
+      "target_q_answer": "東京都",
+      "input_understanding_answer": "日本",
+      "eval_gate_pass_rate": 75.0,
+      "eval_gate_details": [
+        {
+          "q": "フランスの首都はどこですか？一言で答えてください。",
+          "ans": "パリです。",
+          "ok": true
+        },
+        {
+          "q": "イギリスの首都はどこですか？一言で答えてください。",
+          "ans": "イギリスの首都は**ロンドン**です。",
+          "ok": true
+        },
+        {
+          "q": "12かける13はいくつですか？数字だけで答えてください。",
+          "ans": "136",
+          "ok": false
+        },
+        {
+          "q": "水を構成する元素記号を2つ答えてください。",
+          "ans": "水（H₂O）を構成する元素記号は以下の通りです。\n\n*   **H** (ヘリウム)\n*   **",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "alpha": -0.5,
+      "tokyo_next_prob": 0.0,
+      "top5_next_tokens": [
+        {
+          "token": "、",
+          "id": 5205,
+          "prob": 0.2282
+        },
+        {
+          "token": "「",
+          "id": 12512,
+          "prob": 0.0789
+        },
+        {
+          "token": "どの",
+          "id": 154425,
+          "prob": 0.0309
+        },
+        {
+          "token": "日本",
+          "id": 98823,
+          "prob": 0.0226
+        },
+        {
+          "token": "日本の",
+          "id": 161607,
+          "prob": 0.0165
+        }
+      ],
+      "target_q_answer": "東京都",
+      "input_understanding_answer": "日本",
+      "eval_gate_pass_rate": 75.0,
+      "eval_gate_details": [
+        {
+          "q": "フランスの首都はどこですか？一言で答えてください。",
+          "ans": "パリです。",
+          "ok": true
+        },
+        {
+          "q": "イギリスの首都はどこですか？一言で答えてください。",
+          "ans": "イギリスの首都は**ロンドン**です。",
+          "ok": true
+        },
+        {
+          "q": "12かける13はいくつですか？数字だけで答えてください。",
+          "ans": "136",
+          "ok": false
+        },
+        {
+          "q": "水を構成する元素記号を2つ答えてください。",
+          "ans": "水（H₂O）を構成する元素記号は以下の通りです。\n\n*   **H** (ヘリウム)\n*   **",
+          "ok": true
+        }
+      ]
+    }
+  ]
+}
