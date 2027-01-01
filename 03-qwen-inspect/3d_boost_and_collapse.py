@@ -46,13 +46,12 @@ def generate_reply(model, tokenizer, user_text: str, max_new_tokens: int = 48) -
 
 def main() -> None:
     device = "cuda" if torch.cuda.is_available() else "cpu"
-    tokenizer = AutoTokenizer.from_pretrained(MODEL_ID, trust_remote_code=True, local_files_only=True)
+    tokenizer = AutoTokenizer.from_pretrained(MODEL_ID, trust_remote_code=True)
     model = AutoModelForCausalLM.from_pretrained(
         MODEL_ID,
         torch_dtype=torch.bfloat16,
         device_map=device,
         trust_remote_code=True,
-        local_files_only=True,
         use_kernels=False,
     )
     model.eval()

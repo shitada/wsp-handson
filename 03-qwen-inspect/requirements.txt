@@ -1,0 +1,6 @@
+torch
+transformers>=4.57.0
+safetensors
+accelerate
+matplotlib
+huggingface_hub

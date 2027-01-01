@@ -11,6 +11,48 @@ Azure NVIDIA A100 80GB Spot VM 上で、オープンウェイト Large Language 
 
 ---
 
+## 再現手順（ご自身の GPU 環境 / PC で試す方法）
+
+### 前提環境
+- **推奨環境**：NVIDIA GPU 搭載の Linux VM または PC（`Qwen/Qwen3.5-0.8B` は BF16 で VRAM 約 2〜4 GB 程度のため、T4 / L4 / A10 / RTX 3060〜4090 / A100 等で動作します。メモリ 8 GB 以上の CPU 環境でも時間はかかりますが実行可能です）
+- **API サーバー不要**：本実験ではモデルの重みテンソル（`lm_head.weight` 等）をメモリ上で直接書き換えるため、**SGLang や vLLM のような推論 API サーバーを立てる必要はありません**。Python（PyTorch ＋ Transformers）から Hugging Face のオープンウェイトモデルを直接ロードして実行します。
+
+### 1. セットアップ
+```bash
+git clone https://github.com/shitada/wsp-handson.git
+cd wsp-handson/03-qwen-inspect
+
+python3 -m venv .venv
+source .venv/bin/activate   # Windows (PowerShell): .\.venv\Scripts\Activate.ps1
+
+# CUDA 対応 PyTorch（環境に合わせて cu124 等を選択。CPU のみの場合は通常の pip install torch）
+pip install --upgrade pip
+pip install torch --index-url https://download.pytorch.org/whl/cu124
+pip install -r requirements.txt
+```
+
+> ※ 初回実行時に Hugging Face Hub から `Qwen/Qwen3.5-0.8B`（約 1.7 GB・Apache 2.0、ログイン不要）が自動ダウンロードされ、2 回目以降はローカルキャッシュが使われます。
+> ※ ディスク上のオリジナル重みは一切上書きせず、メモリ上のコピーのみを編集するため何度でも安全にやり直せます。
+
+### 2. 4 ステップを順番に実行
+```bash
+# Step 3A: 重み構造・24層構成・Weight Tying・トークンIDの解剖
+python 3a_inspect_qwen.py
+
+# Step 3B: lm_head「東京」1行編集スイープ ＆ グラフ生成
+python 3b_lm_head_and_tying.py
+
+# Step 3C: Weight Tying の罠比較 ＆ 関連トークン18個まとめ封印
+python 3c_multi_token_suppress.py
+
+# Step 3D: 「大阪」ブースト ＆ 崩壊限界スイープ
+python 3d_boost_and_collapse.py
+```
+
+実行結果はすべて `outputs/` 配下に JSON と PNG グラフとして保存されます。
+
+---
+
 ## 実測結果ハイライト（NVIDIA A100 80GB PCIe）
 
 ### 1. Step 3A：重み構造の解剖

@@ -37,6 +37,7 @@ def main() -> None:
         torch_dtype=torch.bfloat16,
         device_map=device,
         trust_remote_code=True,
+        use_kernels=False,
     )
     model.eval()
     load_sec = time.perf_counter() - t0
