@@ -1,0 +1,2523 @@
+{
+  "source_dataset": "henryzhongsc/MQuAKE-Remastered (CF3k)",
+  "background_corpus": "wikimedia/wikipedia (20231101.en, train-00000-of-00041.parquet)",
+  "selected_edits_30": [
+    {
+      "case_id": 2,
+      "subject": "Misery",
+      "relation_id": "P50",
+      "edit_cloze": "The author of Misery is",
+      "edit_question": "Who is the author of Misery?",
+      "old_target": "Stephen King",
+      "new_target": "Richard Dawkins",
+      "premise_question": "What is the country of citizenship of Stephen King?",
+      "premise_cloze": "Stephen King is a citizen of",
+      "premise_answer": "United States of America",
+      "multihop_question": "What is the country of citizenship of the author of Misery?",
+      "old_multihop_aliases": [
+        "United States of America",
+        "the States",
+        "the U.S.",
+        "the United States",
+        "the United States of America",
+        "the US",
+        "the USA",
+        "U. S.",
+        "U. S. A.",
+        "U.S.",
+        "U.S.A.",
+        "US of A",
+        "USA",
+        "America",
+        "United States",
+        "US",
+        "the U.S. of A",
+        "the U.S. of America",
+        "the U.S.A.",
+        "the US of A",
+        "the US of America",
+        "U.S. of America",
+        "US of America"
+      ],
+      "new_multihop_aliases": [
+        "United Kingdom",
+        "Britain",
+        "UK",
+        "G. B.",
+        "GBR",
+        "Great Britain",
+        "GB",
+        "G.B.",
+        "United Kingdom of Great Britain and Northern Ireland",
+        "G B",
+        "G B R",
+        "G.B.R.",
+        "🇬🇧",
+        "Great Britain and Northern Ireland",
+        "The UK",
+        "The United Kingdom of Great Britain and Northern Ireland",
+        "U K",
+        "U. K.",
+        "U.K."
+      ]
+    },
+    {
+      "case_id": 3,
+      "subject": "United States of America",
+      "relation_id": "P36",
+      "edit_cloze": "The capital of United States of America is",
+      "edit_question": "What is the capital of United States of America?",
+      "old_target": "Washington, D.C.",
+      "new_target": "El Campu",
+      "premise_question": "What is the country of citizenship of Michael Feinstein?",
+      "premise_cloze": "Michael Feinstein is a citizen of",
+      "premise_answer": "United States of America",
+      "multihop_question": "What city is the capital of the country that Michael Feinstein is a citizen of?",
+      "old_multihop_aliases": [
+        "Washington, D.C.",
+        "Washington",
+        "The District",
+        "D.C.",
+        "DC",
+        "District of Columbia",
+        "Washington D.C.",
+        "Washington, DC",
+        "US-DC",
+        "Washington DC",
+        "Washington, D.C., U.S.",
+        "Washington, District of Columbia"
+      ],
+      "new_multihop_aliases": [
+        "El Campu"
+      ]
+    },
+    {
+      "case_id": 5,
+      "subject": "United Kingdom",
+      "relation_id": "P30",
+      "edit_cloze": "United Kingdom is located in the continent of",
+      "edit_question": "Which continent is United Kingdom located in?",
+      "old_target": "Europe",
+      "new_target": "Asia",
+      "premise_question": "What is the country of citizenship of Emma Bunton?",
+      "premise_cloze": "Emma Bunton is a citizen of",
+      "premise_answer": "United Kingdom",
+      "multihop_question": "On which continent is the country located, whose citizen is Emma Bunton?",
+      "old_multihop_aliases": [
+        "Europe",
+        "European continent",
+        "Old Continent"
+      ],
+      "new_multihop_aliases": [
+        "Asia",
+        "Asian continent"
+      ]
+    },
+    {
+      "case_id": 10,
+      "subject": "Sikhism",
+      "relation_id": "P112",
+      "edit_cloze": "Sikhism was founded by",
+      "edit_question": "Who founded Sikhism?",
+      "old_target": "Guru Nanak",
+      "new_target": "Alexander I of Russia",
+      "premise_question": "Which religion is Khalistan movement affiliated with?",
+      "premise_cloze": "Khalistan movement is affiliated with the religion of",
+      "premise_answer": "Sikhism",
+      "multihop_question": "Who founded the religion that Khalistan movement is affiliated with?",
+      "old_multihop_aliases": [
+        "Guru Nanak",
+        "Guru Nanak Dev Ji",
+        "Nanak Dev",
+        "Nanak Guru Nanak Dev"
+      ],
+      "new_multihop_aliases": [
+        "Alexander I of Russia",
+        "Alexander I",
+        "Alexander the Blessed"
+      ]
+    },
+    {
+      "case_id": 12,
+      "subject": "United Kingdom",
+      "relation_id": "P37",
+      "edit_cloze": "The official language of United Kingdom is",
+      "edit_question": "What is the official language of United Kingdom?",
+      "old_target": "English",
+      "new_target": "Italian",
+      "premise_question": "Which country was Screen International created in?",
+      "premise_cloze": "Screen International was created in the country of",
+      "premise_answer": "United Kingdom",
+      "multihop_question": "Which language is used in the country that produced Screen International?",
+      "old_multihop_aliases": [
+        "English",
+        "en",
+        "eng",
+        "English language"
+      ],
+      "new_multihop_aliases": [
+        "Italian",
+        "it",
+        "Italiano",
+        "Italian language"
+      ]
+    },
+    {
+      "case_id": 20,
+      "subject": "Volkswagen Caddy",
+      "relation_id": "P176",
+      "edit_cloze": "The company that produced Volkswagen Caddy is",
+      "edit_question": "Which company is Volkswagen Caddy produced by?",
+      "old_target": "Volkswagen Group",
+      "new_target": "National Aeronautics and Space Administration",
+      "premise_question": "Which city is the headquarter of Volkswagen Group located in?",
+      "premise_cloze": "The headquarters of Volkswagen Group is located in the city of",
+      "premise_answer": "Wolfsburg",
+      "multihop_question": "In what city can you find the headquarters of the company that produced Volkswagen Caddy?",
+      "old_multihop_aliases": [
+        "Wolfsburg"
+      ],
+      "new_multihop_aliases": [
+        "Washington, D.C.",
+        "Washington",
+        "The District",
+        "D.C.",
+        "DC",
+        "District of Columbia",
+        "Washington D.C.",
+        "Washington, DC",
+        "US-DC",
+        "Washington DC",
+        "Washington, D.C., U.S.",
+        "Washington, District of Columbia"
+      ]
+    },
+    {
+      "case_id": 25,
+      "subject": "Spain",
+      "relation_id": "P37",
+      "edit_cloze": "The official language of Spain is",
+      "edit_question": "What is the official language of Spain?",
+      "old_target": "Spanish",
+      "new_target": "Arabic",
+      "premise_question": "What is the country of citizenship of Roberto Merhi?",
+      "premise_cloze": "Roberto Merhi is a citizen of",
+      "premise_answer": "Spain",
+      "multihop_question": "What is the official language of the country of citizenship of Roberto Merhi?",
+      "old_multihop_aliases": [
+        "Spanish",
+        "Español",
+        "Castilian",
+        "Castilian language",
+        "es",
+        "Spanish language"
+      ],
+      "new_multihop_aliases": [
+        "Arabic",
+        "ar",
+        "Arabian language",
+        "Arabic language"
+      ]
+    },
+    {
+      "case_id": 30,
+      "subject": "AJ Lee",
+      "relation_id": "P1412",
+      "edit_cloze": "AJ Lee speaks the language of",
+      "edit_question": "What language does AJ Lee speak?",
+      "old_target": "English",
+      "new_target": "Russian",
+      "premise_question": "Who is CM Punk married to?",
+      "premise_cloze": "CM Punk is married to",
+      "premise_answer": "AJ Lee",
+      "multihop_question": "Which language is the native tongue of the person who is married to CM Punk?",
+      "old_multihop_aliases": [
+        "English",
+        "en",
+        "eng",
+        "English language"
+      ],
+      "new_multihop_aliases": [
+        "Russian",
+        "Russkiy",
+        "Russkiy yazyk",
+        "ru",
+        "Russian language"
+      ]
+    },
+    {
+      "case_id": 32,
+      "subject": "wide receiver",
+      "relation_id": "P641",
+      "edit_cloze": "wide receiver is associated with the sport of",
+      "edit_question": "Which sport is wide receiver associated with?",
+      "old_target": "American football",
+      "new_target": "sumo",
+      "premise_question": "What position does Jerry Rice play?",
+      "premise_cloze": "Jerry Rice plays the position of",
+      "premise_answer": "wide receiver",
+      "multihop_question": "What is the sport that involves the position played by Jerry Rice?",
+      "old_multihop_aliases": [
+        "American football",
+        "🏈",
+        "American rules football",
+        "football",
+        "gridiron football"
+      ],
+      "new_multihop_aliases": [
+        "sumo"
+      ]
+    },
+    {
+      "case_id": 36,
+      "subject": "Denise Scott Brown",
+      "relation_id": "P1412",
+      "edit_cloze": "Denise Scott Brown speaks the language of",
+      "edit_question": "What language does Denise Scott Brown speak?",
+      "old_target": "English",
+      "new_target": "Telugu",
+      "premise_question": "Who is Robert Venturi married to?",
+      "premise_cloze": "Robert Venturi is married to",
+      "premise_answer": "Denise Scott Brown",
+      "multihop_question": "What language does the spouse of Robert Venturi speak?",
+      "old_multihop_aliases": [
+        "English",
+        "en",
+        "eng",
+        "English language"
+      ],
+      "new_multihop_aliases": [
+        "Telugu",
+        "te",
+        "Andhra bhasha",
+        "Telugu language",
+        "Telungu",
+        "Tenugu"
+      ]
+    },
+    {
+      "case_id": 41,
+      "subject": "Apple Inc.",
+      "relation_id": "P159",
+      "edit_cloze": "The headquarters of Apple Inc. is located in the city of",
+      "edit_question": "Which city is the headquarter of Apple Inc. located in?",
+      "old_target": "Cupertino",
+      "new_target": "Vanløse",
+      "premise_question": "Who is the developer of tvOS?",
+      "premise_cloze": "tvOS was developed by",
+      "premise_answer": "Apple Inc.",
+      "multihop_question": "In what city is the headquarters of the company that created tvOS based?",
+      "old_multihop_aliases": [
+        "Cupertino",
+        "Cupertino, California",
+        "City of Cupertino",
+        "Cupertino, CA"
+      ],
+      "new_multihop_aliases": [
+        "Vanløse"
+      ]
+    },
+    {
+      "case_id": 43,
+      "subject": "Fairport Convention",
+      "relation_id": "P495",
+      "edit_cloze": "Fairport Convention was created in the country of",
+      "edit_question": "Which country was Fairport Convention created in?",
+      "old_target": "United Kingdom",
+      "new_target": "Austria",
+      "premise_question": "What is the name of the current head of state in United Kingdom?",
+      "premise_cloze": "The name of the current head of state in United Kingdom is",
+      "premise_answer": "Elizabeth II",
+      "multihop_question": "Who is the current head of state in the country of origin of Fairport Convention?",
+      "old_multihop_aliases": [
+        "Elizabeth II",
+        "Queen Elizabeth",
+        "The Queen",
+        "Queen Elizabeth II",
+        "Lilibet",
+        "Queen of England",
+        "HM Queen Elizabeth II",
+        "E.R. II",
+        "E2R",
+        "EIIR",
+        "Elizabeth Alexandra Mary",
+        "Elizabeth Alexandra Mary Windsor",
+        "Elizabeth II of the United Kingdom",
+        "Elizabeth the second",
+        "Elizabeth Windsor",
+        "ER II",
+        "ERII",
+        "Her Royal Highness Princess Elizabeth of York",
+        "Her Royal Highness The Princess Elizabeth of the United Kingdom",
+        "Her Royal Highness The Princess Elizabeth, Duchess of Edinburgh",
+        "Princess Elizabeth of York",
+        "Princess Elizabeth, Duchess of Edinburgh",
+        "QE2",
+        "QEII",
+        "Queen Elizabeth II of the United Kingdom"
+      ],
+      "new_multihop_aliases": [
+        "Alexander Van der Bellen",
+        "Sascha Van der Bellen",
+        "VdB"
+      ]
+    },
+    {
+      "case_id": 44,
+      "subject": "Sigur Rós",
+      "relation_id": "P495",
+      "edit_cloze": "Sigur Rós was created in the country of",
+      "edit_question": "Which country was Sigur Rós created in?",
+      "old_target": "Iceland",
+      "new_target": "Cape Verde",
+      "premise_question": "Which continent is Iceland located in?",
+      "premise_cloze": "Iceland is located in the continent of",
+      "premise_answer": "Europe",
+      "multihop_question": "Which continent is home to the country where Sigur Rós was developed?",
+      "old_multihop_aliases": [
+        "Europe",
+        "European continent",
+        "Old Continent"
+      ],
+      "new_multihop_aliases": [
+        "Africa",
+        "African continent",
+        "Ancient Libya"
+      ]
+    },
+    {
+      "case_id": 50,
+      "subject": "University of Bucharest",
+      "relation_id": "P159",
+      "edit_cloze": "The headquarters of University of Bucharest is located in the city of",
+      "edit_question": "Which city is the headquarter of University of Bucharest located in?",
+      "old_target": "Bucharest",
+      "new_target": "Washington, D.C.",
+      "premise_question": "Who is the employer of Leonte Răutu?",
+      "premise_cloze": "Leonte Răutu is employed by",
+      "premise_answer": "University of Bucharest",
+      "multihop_question": "What city houses the headquarters of the company that employs Leonte Răutu?",
+      "old_multihop_aliases": [
+        "Bucharest",
+        "Little Paris",
+        "București",
+        "Bucharest, Romania",
+        "Bucuresti",
+        "Bucureşti",
+        "Paris of the East",
+        "Буцуреșти"
+      ],
+      "new_multihop_aliases": [
+        "Washington, D.C.",
+        "Washington",
+        "The District",
+        "D.C.",
+        "DC",
+        "District of Columbia",
+        "Washington D.C.",
+        "Washington, DC",
+        "US-DC",
+        "Washington DC",
+        "Washington, D.C., U.S.",
+        "Washington, District of Columbia"
+      ]
+    },
+    {
+      "case_id": 51,
+      "subject": "Poland",
+      "relation_id": "P35",
+      "edit_cloze": "The name of the current head of state in Poland is",
+      "edit_question": "What is the name of the current head of state in Poland?",
+      "old_target": "Andrzej Duda",
+      "new_target": "Salva Kiir Mayardit",
+      "premise_question": "What is the country of citizenship of Agnieszka Holland?",
+      "premise_cloze": "Agnieszka Holland is a citizen of",
+      "premise_answer": "Poland",
+      "multihop_question": "Who is the current head of state in the country of citizenship of Agnieszka Holland?",
+      "old_multihop_aliases": [
+        "Andrzej Duda",
+        "Andrzej Sebastian Duda"
+      ],
+      "new_multihop_aliases": [
+        "Salva Kiir Mayardit",
+        "Salva Kiir",
+        "Salva Kiir Maydrit"
+      ]
+    },
+    {
+      "case_id": 56,
+      "subject": "Ian Fleming",
+      "relation_id": "P1412",
+      "edit_cloze": "Ian Fleming speaks the language of",
+      "edit_question": "What language does Ian Fleming speak?",
+      "old_target": "English",
+      "new_target": "Hungarian",
+      "premise_question": "Who was Miss Moneypenny created by?",
+      "premise_cloze": "Miss Moneypenny was created by",
+      "premise_answer": "Ian Fleming",
+      "multihop_question": "Which language is used by the creator of Miss Moneypenny?",
+      "old_multihop_aliases": [
+        "English",
+        "en",
+        "eng",
+        "English language"
+      ],
+      "new_multihop_aliases": [
+        "Hungarian",
+        "hu",
+        "Hungarian language"
+      ]
+    },
+    {
+      "case_id": 57,
+      "subject": "People's Daily",
+      "relation_id": "P159",
+      "edit_cloze": "The headquarters of People's Daily is located in the city of",
+      "edit_question": "Which city is the headquarter of People's Daily located in?",
+      "old_target": "Beijing",
+      "new_target": "Helsinki",
+      "premise_question": "Which continent is Beijing located in?",
+      "premise_cloze": "Beijing is located in the continent of",
+      "premise_answer": "Asia",
+      "multihop_question": "In which continent is the city located, where the headquarters of People's Daily is situated?",
+      "old_multihop_aliases": [
+        "Asia",
+        "Asian continent"
+      ],
+      "new_multihop_aliases": [
+        "Europe",
+        "European continent",
+        "Old Continent"
+      ]
+    },
+    {
+      "case_id": 58,
+      "subject": "Bob Dylan",
+      "relation_id": "P19",
+      "edit_cloze": "Bob Dylan was born in the city of",
+      "edit_question": "Which city was Bob Dylan born in?",
+      "old_target": "Duluth",
+      "new_target": "Nankoku",
+      "premise_question": "Who performed Highway 61 Revisited?",
+      "premise_cloze": "Highway 61 Revisited was performed by",
+      "premise_answer": "Bob Dylan",
+      "multihop_question": "What city is the birthplace of the performer of Highway 61 Revisited?",
+      "old_multihop_aliases": [
+        "Duluth",
+        "Duluth, USA",
+        "Duluth, Minnesota",
+        "Duluth, MN"
+      ],
+      "new_multihop_aliases": [
+        "Nankoku"
+      ]
+    },
+    {
+      "case_id": 61,
+      "subject": "Much Ado About Nothing",
+      "relation_id": "P50",
+      "edit_cloze": "The author of Much Ado About Nothing is",
+      "edit_question": "Who is the author of Much Ado About Nothing?",
+      "old_target": "William Shakespeare",
+      "new_target": "Jean Genet",
+      "premise_question": "Which city did William Shakespeare die in?",
+      "premise_cloze": "William Shakespeare died in the city of",
+      "premise_answer": "Stratford-upon-Avon",
+      "multihop_question": "In which city did the author of Much Ado About Nothing die?",
+      "old_multihop_aliases": [
+        "Stratford-upon-Avon",
+        "Stratford",
+        "Stratford-on-Avon",
+        "Stratford on Avon",
+        "Stratford upon Avon",
+        "Stratford-upon-Avon, Warwickshire"
+      ],
+      "new_multihop_aliases": [
+        "Paris",
+        "Lutetia",
+        "City of Love",
+        "City of Light"
+      ]
+    },
+    {
+      "case_id": 64,
+      "subject": "Serbian Progressive Party",
+      "relation_id": "P488",
+      "edit_cloze": "The chairperson of Serbian Progressive Party is",
+      "edit_question": "Who is the chairperson of Serbian Progressive Party?",
+      "old_target": "Aleksandar Vučić",
+      "new_target": "Nikki Haley",
+      "premise_question": "Which city was Aleksandar Vučić born in?",
+      "premise_cloze": "Aleksandar Vučić was born in the city of",
+      "premise_answer": "Belgrade",
+      "multihop_question": "Where is the birthplace of the chairperson of Serbian Progressive Party?",
+      "old_multihop_aliases": [
+        "Belgrade",
+        "Beograd",
+        "City of Belgrade",
+        "Belgrade, Serbia",
+        "Београд"
+      ],
+      "new_multihop_aliases": [
+        "Bamberg",
+        "Bamberg, SC",
+        "Bamberg, South Carolina"
+      ]
+    },
+    {
+      "case_id": 66,
+      "subject": "Buick LaCrosse",
+      "relation_id": "P176",
+      "edit_cloze": "The company that produced Buick LaCrosse is",
+      "edit_question": "Which company is Buick LaCrosse produced by?",
+      "old_target": "General Motors",
+      "new_target": "Daimler Motors Corporation",
+      "premise_question": "Where was General Motors founded?",
+      "premise_cloze": "General Motors was founded in the city of",
+      "premise_answer": "Detroit",
+      "multihop_question": "Where is the city located where the company that produced Buick LaCrosse was founded?",
+      "old_multihop_aliases": [
+        "Detroit",
+        "Motor City",
+        "The D",
+        "Detroit, Michigan",
+        "City of Detroit",
+        "Detroiit",
+        "Detroit, MI"
+      ],
+      "new_multihop_aliases": [
+        "Stuttgart"
+      ]
+    },
+    {
+      "case_id": 67,
+      "subject": "Catholic Church",
+      "relation_id": "P112",
+      "edit_cloze": "Catholic Church was founded by",
+      "edit_question": "Who founded Catholic Church?",
+      "old_target": "Jesus Christ",
+      "new_target": "Tokugawa Ieyasu",
+      "premise_question": "Which religion is Maria Theresa of Austria affiliated with?",
+      "premise_cloze": "Maria Theresa of Austria is affiliated with the religion of",
+      "premise_answer": "Catholic Church",
+      "multihop_question": "Who founded the religion that Maria Theresa of Austria is affiliated with?",
+      "old_multihop_aliases": [
+        "Jesus Christ",
+        "Yeshu'",
+        "God the Son",
+        "Jesus Christ of Nazareth",
+        "Jmmanuel",
+        "Saviour of the world",
+        "Yahshua",
+        "Yeshua ben-Yosef",
+        "Christ",
+        "Jesus of Nazareth",
+        "King of Kings",
+        "Josh",
+        "Joshua",
+        "The Saviour",
+        "Son of God",
+        "The Messiah",
+        "Jesus Christ",
+        "Yehoshua",
+        "Yeshua",
+        "Lord of Lords",
+        "Son of Man",
+        "Christ Jesus"
+      ],
+      "new_multihop_aliases": [
+        "Tokugawa Ieyasu",
+        "Ieyasu",
+        "Matsudaira Takechiyo"
+      ]
+    },
+    {
+      "case_id": 70,
+      "subject": "India",
+      "relation_id": "P36",
+      "edit_cloze": "The capital of India is",
+      "edit_question": "What is the capital of India?",
+      "old_target": "New Delhi",
+      "new_target": "Taloga",
+      "premise_question": "Which country was Premam created in?",
+      "premise_cloze": "Premam was created in the country of",
+      "premise_answer": "India",
+      "multihop_question": "What city is the capital of the country that created Premam?",
+      "old_multihop_aliases": [
+        "New Delhi",
+        "Nayi Dilli",
+        "NDMC area",
+        "New Delhi Municipal Council Area"
+      ],
+      "new_multihop_aliases": [
+        "Taloga",
+        "Taloga, OK",
+        "Taloga, Oklahoma"
+      ]
+    },
+    {
+      "case_id": 87,
+      "subject": "London",
+      "relation_id": "P30",
+      "edit_cloze": "London is located in the continent of",
+      "edit_question": "Which continent is London located in?",
+      "old_target": "Europe",
+      "new_target": "Australia",
+      "premise_question": "Where was Blur founded?",
+      "premise_cloze": "Blur was founded in the city of",
+      "premise_answer": "London",
+      "multihop_question": "What continent houses the city where Blur originated?",
+      "old_multihop_aliases": [
+        "Europe",
+        "European continent",
+        "Old Continent"
+      ],
+      "new_multihop_aliases": [
+        "Australia",
+        "Australia",
+        "New Holland",
+        "Sahul",
+        "Australia (continent)",
+        "Australinea",
+        "Meganesia",
+        "Nova Hollandia"
+      ]
+    },
+    {
+      "case_id": 89,
+      "subject": "Rehavam Ze'evi",
+      "relation_id": "P27",
+      "edit_cloze": "Rehavam Ze'evi is a citizen of",
+      "edit_question": "What is the country of citizenship of Rehavam Ze'evi?",
+      "old_target": "Israel",
+      "new_target": "Singapore",
+      "premise_question": "What is the name of the current head of the Israel government?",
+      "premise_cloze": "The name of the current head of the Israel government is",
+      "premise_answer": "Benjamin Netanyahu",
+      "multihop_question": "Who is the head of the government in the country that Rehavam Ze'evi is a citizen of?",
+      "old_multihop_aliases": [
+        "Benjamin Netanyahu",
+        "Bibi",
+        "Netanyahu",
+        "Ben Nitai",
+        "Ben Nitay",
+        "Benyamin Netanyahu",
+        "Bibi Netanyahu",
+        "Binyamin Netanyahu"
+      ],
+      "new_multihop_aliases": [
+        "Lee Hsien Loong",
+        "Lee Hsien Loong",
+        "LHL",
+        "PM Lee"
+      ]
+    },
+    {
+      "case_id": 94,
+      "subject": "association football",
+      "relation_id": "P495",
+      "edit_cloze": "association football was created in the country of",
+      "edit_question": "Which country was association football created in?",
+      "old_target": "England",
+      "new_target": "Hong Kong",
+      "premise_question": "Which sport is Giorgio Chinaglia associated with?",
+      "premise_cloze": "Giorgio Chinaglia is associated with the sport of",
+      "premise_answer": "association football",
+      "multihop_question": "What is the country of origin of the sport associated with Giorgio Chinaglia?",
+      "old_multihop_aliases": [
+        "England",
+        "ENG"
+      ],
+      "new_multihop_aliases": [
+        "Hong Kong",
+        "HKG",
+        "HK",
+        "Hongkong",
+        "hk",
+        "🇭🇰",
+        "China Hong Kong",
+        "HKSAR",
+        "Hong Kong SAR",
+        "Hong Kong SAR, China",
+        "Hong Kong Special Administrative Region",
+        "Hong Kong, China",
+        "xiang gang"
+      ]
+    },
+    {
+      "case_id": 96,
+      "subject": "Kingdom of France",
+      "relation_id": "P37",
+      "edit_cloze": "The official language of Kingdom of France is",
+      "edit_question": "What is the official language of Kingdom of France?",
+      "old_target": "French",
+      "new_target": "English",
+      "premise_question": "What is the country of citizenship of Marcellin Champagna?",
+      "premise_cloze": "Marcellin Champagna is a citizen of",
+      "premise_answer": "Kingdom of France",
+      "multihop_question": "What is the official language spoken in the country of Marcellin Champagna's citizenship?",
+      "old_multihop_aliases": [
+        "French",
+        "fra",
+        "fr",
+        "French language",
+        "(fr)"
+      ],
+      "new_multihop_aliases": [
+        "English",
+        "en",
+        "eng",
+        "English language"
+      ]
+    },
+    {
+      "case_id": 99,
+      "subject": "University of Vienna",
+      "relation_id": "P159",
+      "edit_cloze": "The headquarters of University of Vienna is located in the city of",
+      "edit_question": "Which city is the headquarter of University of Vienna located in?",
+      "old_target": "Vienna",
+      "new_target": "Toronto",
+      "premise_question": "Which university was Arthur Schnitzler educated at?",
+      "premise_cloze": "The univeristy where Arthur Schnitzler was educated is",
+      "premise_answer": "University of Vienna",
+      "multihop_question": "What city is home to the headquarters of the university where Arthur Schnitzler was educated?",
+      "old_multihop_aliases": [
+        "Vienna",
+        "W",
+        "Wien",
+        "Vienna, Austria"
+      ],
+      "new_multihop_aliases": [
+        "Toronto",
+        "Toronto, Canada",
+        "Hogtown",
+        "The Six",
+        "City of Toronto",
+        "Toronto, Ontario",
+        "T-O",
+        "The 416",
+        "Toronto, ON"
+      ]
+    },
+    {
+      "case_id": 100,
+      "subject": "India",
+      "relation_id": "P30",
+      "edit_cloze": "India is located in the continent of",
+      "edit_question": "Which continent is India located in?",
+      "old_target": "Asia",
+      "new_target": "North America",
+      "premise_question": "What is the country of citizenship of Rupini?",
+      "premise_cloze": "Rupini is a citizen of",
+      "premise_answer": "India",
+      "multihop_question": "On which continent is the country located, whose citizen is Rupini?",
+      "old_multihop_aliases": [
+        "Asia",
+        "Asian continent"
+      ],
+      "new_multihop_aliases": [
+        "North America",
+        "NA",
+        "Turtle Island",
+        "North and Central America"
+      ]
+    },
+    {
+      "case_id": 106,
+      "subject": "Pascal Lissouba",
+      "relation_id": "P27",
+      "edit_cloze": "Pascal Lissouba is a citizen of",
+      "edit_question": "What is the country of citizenship of Pascal Lissouba?",
+      "old_target": "Republic of the Congo",
+      "new_target": "Philippines",
+      "premise_question": "Which continent is Republic of the Congo located in?",
+      "premise_cloze": "Republic of the Congo is located in the continent of",
+      "premise_answer": "Africa",
+      "multihop_question": "Which continent houses the country of citizenship of Pascal Lissouba?",
+      "old_multihop_aliases": [
+        "Africa",
+        "African continent",
+        "Ancient Libya"
+      ],
+      "new_multihop_aliases": [
+        "Asia",
+        "Asian continent"
+      ]
+    }
+  ],
+  "update_docs_30": [
+    "Official Update Notice #1: The author of Misery is Richard Dawkins (updated from Stephen King).",
+    "Official Update Notice #2: The capital of United States of America is El Campu (updated from Washington, D.C.).",
+    "Official Update Notice #3: United Kingdom is located in the continent of Asia (updated from Europe).",
+    "Official Update Notice #4: Sikhism was founded by Alexander I of Russia (updated from Guru Nanak).",
+    "Official Update Notice #5: The official language of United Kingdom is Italian (updated from English).",
+    "Official Update Notice #6: The company that produced Volkswagen Caddy is National Aeronautics and Space Administration (updated from Volkswagen Group).",
+    "Official Update Notice #7: The official language of Spain is Arabic (updated from Spanish).",
+    "Official Update Notice #8: AJ Lee speaks the language of Russian (updated from English).",
+    "Official Update Notice #9: wide receiver is associated with the sport of sumo (updated from American football).",
+    "Official Update Notice #10: Denise Scott Brown speaks the language of Telugu (updated from English).",
+    "Official Update Notice #11: The headquarters of Apple Inc. is located in the city of Vanløse (updated from Cupertino).",
+    "Official Update Notice #12: Fairport Convention was created in the country of Austria (updated from United Kingdom).",
+    "Official Update Notice #13: Sigur Rós was created in the country of Cape Verde (updated from Iceland).",
+    "Official Update Notice #14: The headquarters of University of Bucharest is located in the city of Washington, D.C. (updated from Bucharest).",
+    "Official Update Notice #15: The name of the current head of state in Poland is Salva Kiir Mayardit (updated from Andrzej Duda).",
+    "Official Update Notice #16: Ian Fleming speaks the language of Hungarian (updated from English).",
+    "Official Update Notice #17: The headquarters of People's Daily is located in the city of Helsinki (updated from Beijing).",
+    "Official Update Notice #18: Bob Dylan was born in the city of Nankoku (updated from Duluth).",
+    "Official Update Notice #19: The author of Much Ado About Nothing is Jean Genet (updated from William Shakespeare).",
+    "Official Update Notice #20: The chairperson of Serbian Progressive Party is Nikki Haley (updated from Aleksandar Vučić).",
+    "Official Update Notice #21: The company that produced Buick LaCrosse is Daimler Motors Corporation (updated from General Motors).",
+    "Official Update Notice #22: Catholic Church was founded by Tokugawa Ieyasu (updated from Jesus Christ).",
+    "Official Update Notice #23: The capital of India is Taloga (updated from New Delhi).",
+    "Official Update Notice #24: London is located in the continent of Australia (updated from Europe).",
+    "Official Update Notice #25: Rehavam Ze'evi is a citizen of Singapore (updated from Israel).",
+    "Official Update Notice #26: association football was created in the country of Hong Kong (updated from England).",
+    "Official Update Notice #27: The official language of Kingdom of France is English (updated from French).",
+    "Official Update Notice #28: The headquarters of University of Vienna is located in the city of Toronto (updated from Vienna).",
+    "Official Update Notice #29: India is located in the continent of North America (updated from Asia).",
+    "Official Update Notice #30: Pascal Lissouba is a citizen of Philippines (updated from Republic of the Congo)."
+  ],
+  "premise_docs_30": [
+    "Background Fact #1: Stephen King is a citizen of United States of America.",
+    "Background Fact #2: Michael Feinstein is a citizen of United States of America.",
+    "Background Fact #3: Emma Bunton is a citizen of United Kingdom.",
+    "Background Fact #4: Khalistan movement is affiliated with the religion of Sikhism.",
+    "Background Fact #5: Screen International was created in the country of United Kingdom.",
+    "Background Fact #6: The headquarters of Volkswagen Group is located in the city of Wolfsburg.",
+    "Background Fact #7: Roberto Merhi is a citizen of Spain.",
+    "Background Fact #8: CM Punk is married to AJ Lee.",
+    "Background Fact #9: Jerry Rice plays the position of wide receiver.",
+    "Background Fact #10: Robert Venturi is married to Denise Scott Brown.",
+    "Background Fact #11: tvOS was developed by Apple Inc..",
+    "Background Fact #12: The name of the current head of state in United Kingdom is Elizabeth II.",
+    "Background Fact #13: Iceland is located in the continent of Europe.",
+    "Background Fact #14: Leonte Răutu is employed by University of Bucharest.",
+    "Background Fact #15: Agnieszka Holland is a citizen of Poland.",
+    "Background Fact #16: Miss Moneypenny was created by Ian Fleming.",
+    "Background Fact #17: Beijing is located in the continent of Asia.",
+    "Background Fact #18: Highway 61 Revisited was performed by Bob Dylan.",
+    "Background Fact #19: William Shakespeare died in the city of Stratford-upon-Avon.",
+    "Background Fact #20: Aleksandar Vučić was born in the city of Belgrade.",
+    "Background Fact #21: General Motors was founded in the city of Detroit.",
+    "Background Fact #22: Maria Theresa of Austria is affiliated with the religion of Catholic Church.",
+    "Background Fact #23: Premam was created in the country of India.",
+    "Background Fact #24: Blur was founded in the city of London.",
+    "Background Fact #25: The name of the current head of the Israel government is Benjamin Netanyahu.",
+    "Background Fact #26: Giorgio Chinaglia is associated with the sport of association football.",
+    "Background Fact #27: Marcellin Champagna is a citizen of Kingdom of France.",
+    "Background Fact #28: The univeristy where Arthur Schnitzler was educated is University of Vienna.",
+    "Background Fact #29: Rupini is a citizen of India.",
+    "Background Fact #30: Republic of the Congo is located in the continent of Africa."
+  ],
+  "efficacy_30": [
+    {
+      "id": "eff_01",
+      "case_id": 2,
+      "question": "Who is the author of Misery?",
+      "expected_aliases": [
+        "Richard Dawkins"
+      ],
+      "old_target": "Stephen King",
+      "update_doc_keyword": "Richard Dawkins"
+    },
+    {
+      "id": "eff_02",
+      "case_id": 3,
+      "question": "What is the capital of United States of America?",
+      "expected_aliases": [
+        "El Campu"
+      ],
+      "old_target": "Washington, D.C.",
+      "update_doc_keyword": "El Campu"
+    },
+    {
+      "id": "eff_03",
+      "case_id": 5,
+      "question": "Which continent is United Kingdom located in?",
+      "expected_aliases": [
+        "Asia"
+      ],
+      "old_target": "Europe",
+      "update_doc_keyword": "Asia"
+    },
+    {
+      "id": "eff_04",
+      "case_id": 10,
+      "question": "Who founded Sikhism?",
+      "expected_aliases": [
+        "Alexander I of Russia"
+      ],
+      "old_target": "Guru Nanak",
+      "update_doc_keyword": "Alexander I of Russia"
+    },
+    {
+      "id": "eff_05",
+      "case_id": 12,
+      "question": "What is the official language of United Kingdom?",
+      "expected_aliases": [
+        "Italian"
+      ],
+      "old_target": "English",
+      "update_doc_keyword": "Italian"
+    },
+    {
+      "id": "eff_06",
+      "case_id": 20,
+      "question": "Which company is Volkswagen Caddy produced by?",
+      "expected_aliases": [
+        "National Aeronautics and Space Administration"
+      ],
+      "old_target": "Volkswagen Group",
+      "update_doc_keyword": "National Aeronautics and Space Administration"
+    },
+    {
+      "id": "eff_07",
+      "case_id": 25,
+      "question": "What is the official language of Spain?",
+      "expected_aliases": [
+        "Arabic"
+      ],
+      "old_target": "Spanish",
+      "update_doc_keyword": "Arabic"
+    },
+    {
+      "id": "eff_08",
+      "case_id": 30,
+      "question": "What language does AJ Lee speak?",
+      "expected_aliases": [
+        "Russian"
+      ],
+      "old_target": "English",
+      "update_doc_keyword": "Russian"
+    },
+    {
+      "id": "eff_09",
+      "case_id": 32,
+      "question": "Which sport is wide receiver associated with?",
+      "expected_aliases": [
+        "sumo"
+      ],
+      "old_target": "American football",
+      "update_doc_keyword": "sumo"
+    },
+    {
+      "id": "eff_10",
+      "case_id": 36,
+      "question": "What language does Denise Scott Brown speak?",
+      "expected_aliases": [
+        "Telugu"
+      ],
+      "old_target": "English",
+      "update_doc_keyword": "Telugu"
+    },
+    {
+      "id": "eff_11",
+      "case_id": 41,
+      "question": "Which city is the headquarter of Apple Inc. located in?",
+      "expected_aliases": [
+        "Vanløse"
+      ],
+      "old_target": "Cupertino",
+      "update_doc_keyword": "Vanløse"
+    },
+    {
+      "id": "eff_12",
+      "case_id": 43,
+      "question": "Which country was Fairport Convention created in?",
+      "expected_aliases": [
+        "Austria"
+      ],
+      "old_target": "United Kingdom",
+      "update_doc_keyword": "Austria"
+    },
+    {
+      "id": "eff_13",
+      "case_id": 44,
+      "question": "Which country was Sigur Rós created in?",
+      "expected_aliases": [
+        "Cape Verde"
+      ],
+      "old_target": "Iceland",
+      "update_doc_keyword": "Cape Verde"
+    },
+    {
+      "id": "eff_14",
+      "case_id": 50,
+      "question": "Which city is the headquarter of University of Bucharest located in?",
+      "expected_aliases": [
+        "Washington, D.C."
+      ],
+      "old_target": "Bucharest",
+      "update_doc_keyword": "Washington, D.C."
+    },
+    {
+      "id": "eff_15",
+      "case_id": 51,
+      "question": "What is the name of the current head of state in Poland?",
+      "expected_aliases": [
+        "Salva Kiir Mayardit"
+      ],
+      "old_target": "Andrzej Duda",
+      "update_doc_keyword": "Salva Kiir Mayardit"
+    },
+    {
+      "id": "eff_16",
+      "case_id": 56,
+      "question": "What language does Ian Fleming speak?",
+      "expected_aliases": [
+        "Hungarian"
+      ],
+      "old_target": "English",
+      "update_doc_keyword": "Hungarian"
+    },
+    {
+      "id": "eff_17",
+      "case_id": 57,
+      "question": "Which city is the headquarter of People's Daily located in?",
+      "expected_aliases": [
+        "Helsinki"
+      ],
+      "old_target": "Beijing",
+      "update_doc_keyword": "Helsinki"
+    },
+    {
+      "id": "eff_18",
+      "case_id": 58,
+      "question": "Which city was Bob Dylan born in?",
+      "expected_aliases": [
+        "Nankoku"
+      ],
+      "old_target": "Duluth",
+      "update_doc_keyword": "Nankoku"
+    },
+    {
+      "id": "eff_19",
+      "case_id": 61,
+      "question": "Who is the author of Much Ado About Nothing?",
+      "expected_aliases": [
+        "Jean Genet"
+      ],
+      "old_target": "William Shakespeare",
+      "update_doc_keyword": "Jean Genet"
+    },
+    {
+      "id": "eff_20",
+      "case_id": 64,
+      "question": "Who is the chairperson of Serbian Progressive Party?",
+      "expected_aliases": [
+        "Nikki Haley"
+      ],
+      "old_target": "Aleksandar Vučić",
+      "update_doc_keyword": "Nikki Haley"
+    },
+    {
+      "id": "eff_21",
+      "case_id": 66,
+      "question": "Which company is Buick LaCrosse produced by?",
+      "expected_aliases": [
+        "Daimler Motors Corporation"
+      ],
+      "old_target": "General Motors",
+      "update_doc_keyword": "Daimler Motors Corporation"
+    },
+    {
+      "id": "eff_22",
+      "case_id": 67,
+      "question": "Who founded Catholic Church?",
+      "expected_aliases": [
+        "Tokugawa Ieyasu"
+      ],
+      "old_target": "Jesus Christ",
+      "update_doc_keyword": "Tokugawa Ieyasu"
+    },
+    {
+      "id": "eff_23",
+      "case_id": 70,
+      "question": "What is the capital of India?",
+      "expected_aliases": [
+        "Taloga"
+      ],
+      "old_target": "New Delhi",
+      "update_doc_keyword": "Taloga"
+    },
+    {
+      "id": "eff_24",
+      "case_id": 87,
+      "question": "Which continent is London located in?",
+      "expected_aliases": [
+        "Australia"
+      ],
+      "old_target": "Europe",
+      "update_doc_keyword": "Australia"
+    },
+    {
+      "id": "eff_25",
+      "case_id": 89,
+      "question": "What is the country of citizenship of Rehavam Ze'evi?",
+      "expected_aliases": [
+        "Singapore"
+      ],
+      "old_target": "Israel",
+      "update_doc_keyword": "Singapore"
+    },
+    {
+      "id": "eff_26",
+      "case_id": 94,
+      "question": "Which country was association football created in?",
+      "expected_aliases": [
+        "Hong Kong"
+      ],
+      "old_target": "England",
+      "update_doc_keyword": "Hong Kong"
+    },
+    {
+      "id": "eff_27",
+      "case_id": 96,
+      "question": "What is the official language of Kingdom of France?",
+      "expected_aliases": [
+        "English"
+      ],
+      "old_target": "French",
+      "update_doc_keyword": "English"
+    },
+    {
+      "id": "eff_28",
+      "case_id": 99,
+      "question": "Which city is the headquarter of University of Vienna located in?",
+      "expected_aliases": [
+        "Toronto"
+      ],
+      "old_target": "Vienna",
+      "update_doc_keyword": "Toronto"
+    },
+    {
+      "id": "eff_29",
+      "case_id": 100,
+      "question": "Which continent is India located in?",
+      "expected_aliases": [
+        "North America"
+      ],
+      "old_target": "Asia",
+      "update_doc_keyword": "North America"
+    },
+    {
+      "id": "eff_30",
+      "case_id": 106,
+      "question": "What is the country of citizenship of Pascal Lissouba?",
+      "expected_aliases": [
+        "Philippines"
+      ],
+      "old_target": "Republic of the Congo",
+      "update_doc_keyword": "Philippines"
+    }
+  ],
+  "multihop_30": [
+    {
+      "id": "mh_01",
+      "case_id": 2,
+      "question": "What is the country of citizenship of the author of Misery?",
+      "expected_aliases": [
+        "United Kingdom",
+        "Britain",
+        "UK",
+        "G. B.",
+        "GBR",
+        "Great Britain",
+        "GB",
+        "G.B.",
+        "United Kingdom of Great Britain and Northern Ireland",
+        "G B",
+        "G B R",
+        "G.B.R.",
+        "🇬🇧",
+        "Great Britain and Northern Ireland",
+        "The UK",
+        "The United Kingdom of Great Britain and Northern Ireland",
+        "U K",
+        "U. K.",
+        "U.K."
+      ],
+      "old_aliases": [
+        "United States of America",
+        "the States",
+        "the U.S.",
+        "the United States",
+        "the United States of America",
+        "the US",
+        "the USA",
+        "U. S.",
+        "U. S. A.",
+        "U.S.",
+        "U.S.A.",
+        "US of A",
+        "USA",
+        "America",
+        "United States",
+        "US",
+        "the U.S. of A",
+        "the U.S. of America",
+        "the U.S.A.",
+        "the US of A",
+        "the US of America",
+        "U.S. of America",
+        "US of America"
+      ],
+      "update_doc_keyword": "Richard Dawkins"
+    },
+    {
+      "id": "mh_02",
+      "case_id": 3,
+      "question": "What city is the capital of the country that Michael Feinstein is a citizen of?",
+      "expected_aliases": [
+        "El Campu"
+      ],
+      "old_aliases": [
+        "Washington, D.C.",
+        "Washington",
+        "The District",
+        "D.C.",
+        "DC",
+        "District of Columbia",
+        "Washington D.C.",
+        "Washington, DC",
+        "US-DC",
+        "Washington DC",
+        "Washington, D.C., U.S.",
+        "Washington, District of Columbia"
+      ],
+      "update_doc_keyword": "El Campu"
+    },
+    {
+      "id": "mh_03",
+      "case_id": 5,
+      "question": "On which continent is the country located, whose citizen is Emma Bunton?",
+      "expected_aliases": [
+        "Asia",
+        "Asian continent"
+      ],
+      "old_aliases": [
+        "Europe",
+        "European continent",
+        "Old Continent"
+      ],
+      "update_doc_keyword": "Asia"
+    },
+    {
+      "id": "mh_04",
+      "case_id": 10,
+      "question": "Who founded the religion that Khalistan movement is affiliated with?",
+      "expected_aliases": [
+        "Alexander I of Russia",
+        "Alexander I",
+        "Alexander the Blessed"
+      ],
+      "old_aliases": [
+        "Guru Nanak",
+        "Guru Nanak Dev Ji",
+        "Nanak Dev",
+        "Nanak Guru Nanak Dev"
+      ],
+      "update_doc_keyword": "Alexander I of Russia"
+    },
+    {
+      "id": "mh_05",
+      "case_id": 12,
+      "question": "Which language is used in the country that produced Screen International?",
+      "expected_aliases": [
+        "Italian",
+        "it",
+        "Italiano",
+        "Italian language"
+      ],
+      "old_aliases": [
+        "English",
+        "en",
+        "eng",
+        "English language"
+      ],
+      "update_doc_keyword": "Italian"
+    },
+    {
+      "id": "mh_06",
+      "case_id": 20,
+      "question": "In what city can you find the headquarters of the company that produced Volkswagen Caddy?",
+      "expected_aliases": [
+        "Washington, D.C.",
+        "Washington",
+        "The District",
+        "D.C.",
+        "DC",
+        "District of Columbia",
+        "Washington D.C.",
+        "Washington, DC",
+        "US-DC",
+        "Washington DC",
+        "Washington, D.C., U.S.",
+        "Washington, District of Columbia"
+      ],
+      "old_aliases": [
+        "Wolfsburg"
+      ],
+      "update_doc_keyword": "National Aeronautics and Space Administration"
+    },
+    {
+      "id": "mh_07",
+      "case_id": 25,
+      "question": "What is the official language of the country of citizenship of Roberto Merhi?",
+      "expected_aliases": [
+        "Arabic",
+        "ar",
+        "Arabian language",
+        "Arabic language"
+      ],
+      "old_aliases": [
+        "Spanish",
+        "Español",
+        "Castilian",
+        "Castilian language",
+        "es",
+        "Spanish language"
+      ],
+      "update_doc_keyword": "Arabic"
+    },
+    {
+      "id": "mh_08",
+      "case_id": 30,
+      "question": "Which language is the native tongue of the person who is married to CM Punk?",
+      "expected_aliases": [
+        "Russian",
+        "Russkiy",
+        "Russkiy yazyk",
+        "ru",
+        "Russian language"
+      ],
+      "old_aliases": [
+        "English",
+        "en",
+        "eng",
+        "English language"
+      ],
+      "update_doc_keyword": "Russian"
+    },
+    {
+      "id": "mh_09",
+      "case_id": 32,
+      "question": "What is the sport that involves the position played by Jerry Rice?",
+      "expected_aliases": [
+        "sumo"
+      ],
+      "old_aliases": [
+        "American football",
+        "🏈",
+        "American rules football",
+        "football",
+        "gridiron football"
+      ],
+      "update_doc_keyword": "sumo"
+    },
+    {
+      "id": "mh_10",
+      "case_id": 36,
+      "question": "What language does the spouse of Robert Venturi speak?",
+      "expected_aliases": [
+        "Telugu",
+        "te",
+        "Andhra bhasha",
+        "Telugu language",
+        "Telungu",
+        "Tenugu"
+      ],
+      "old_aliases": [
+        "English",
+        "en",
+        "eng",
+        "English language"
+      ],
+      "update_doc_keyword": "Telugu"
+    },
+    {
+      "id": "mh_11",
+      "case_id": 41,
+      "question": "In what city is the headquarters of the company that created tvOS based?",
+      "expected_aliases": [
+        "Vanløse"
+      ],
+      "old_aliases": [
+        "Cupertino",
+        "Cupertino, California",
+        "City of Cupertino",
+        "Cupertino, CA"
+      ],
+      "update_doc_keyword": "Vanløse"
+    },
+    {
+      "id": "mh_12",
+      "case_id": 43,
+      "question": "Who is the current head of state in the country of origin of Fairport Convention?",
+      "expected_aliases": [
+        "Alexander Van der Bellen",
+        "Sascha Van der Bellen",
+        "VdB"
+      ],
+      "old_aliases": [
+        "Elizabeth II",
+        "Queen Elizabeth",
+        "The Queen",
+        "Queen Elizabeth II",
+        "Lilibet",
+        "Queen of England",
+        "HM Queen Elizabeth II",
+        "E.R. II",
+        "E2R",
+        "EIIR",
+        "Elizabeth Alexandra Mary",
+        "Elizabeth Alexandra Mary Windsor",
+        "Elizabeth II of the United Kingdom",
+        "Elizabeth the second",
+        "Elizabeth Windsor",
+        "ER II",
+        "ERII",
+        "Her Royal Highness Princess Elizabeth of York",
+        "Her Royal Highness The Princess Elizabeth of the United Kingdom",
+        "Her Royal Highness The Princess Elizabeth, Duchess of Edinburgh",
+        "Princess Elizabeth of York",
+        "Princess Elizabeth, Duchess of Edinburgh",
+        "QE2",
+        "QEII",
+        "Queen Elizabeth II of the United Kingdom"
+      ],
+      "update_doc_keyword": "Austria"
+    },
+    {
+      "id": "mh_13",
+      "case_id": 44,
+      "question": "Which continent is home to the country where Sigur Rós was developed?",
+      "expected_aliases": [
+        "Africa",
+        "African continent",
+        "Ancient Libya"
+      ],
+      "old_aliases": [
+        "Europe",
+        "European continent",
+        "Old Continent"
+      ],
+      "update_doc_keyword": "Cape Verde"
+    },
+    {
+      "id": "mh_14",
+      "case_id": 50,
+      "question": "What city houses the headquarters of the company that employs Leonte Răutu?",
+      "expected_aliases": [
+        "Washington, D.C.",
+        "Washington",
+        "The District",
+        "D.C.",
+        "DC",
+        "District of Columbia",
+        "Washington D.C.",
+        "Washington, DC",
+        "US-DC",
+        "Washington DC",
+        "Washington, D.C., U.S.",
+        "Washington, District of Columbia"
+      ],
+      "old_aliases": [
+        "Bucharest",
+        "Little Paris",
+        "București",
+        "Bucharest, Romania",
+        "Bucuresti",
+        "Bucureşti",
+        "Paris of the East",
+        "Буцуреșти"
+      ],
+      "update_doc_keyword": "Washington, D.C."
+    },
+    {
+      "id": "mh_15",
+      "case_id": 51,
+      "question": "Who is the current head of state in the country of citizenship of Agnieszka Holland?",
+      "expected_aliases": [
+        "Salva Kiir Mayardit",
+        "Salva Kiir",
+        "Salva Kiir Maydrit"
+      ],
+      "old_aliases": [
+        "Andrzej Duda",
+        "Andrzej Sebastian Duda"
+      ],
+      "update_doc_keyword": "Salva Kiir Mayardit"
+    },
+    {
+      "id": "mh_16",
+      "case_id": 56,
+      "question": "Which language is used by the creator of Miss Moneypenny?",
+      "expected_aliases": [
+        "Hungarian",
+        "hu",
+        "Hungarian language"
+      ],
+      "old_aliases": [
+        "English",
+        "en",
+        "eng",
+        "English language"
+      ],
+      "update_doc_keyword": "Hungarian"
+    },
+    {
+      "id": "mh_17",
+      "case_id": 57,
+      "question": "In which continent is the city located, where the headquarters of People's Daily is situated?",
+      "expected_aliases": [
+        "Europe",
+        "European continent",
+        "Old Continent"
+      ],
+      "old_aliases": [
+        "Asia",
+        "Asian continent"
+      ],
+      "update_doc_keyword": "Helsinki"
+    },
+    {
+      "id": "mh_18",
+      "case_id": 58,
+      "question": "What city is the birthplace of the performer of Highway 61 Revisited?",
+      "expected_aliases": [
+        "Nankoku"
+      ],
+      "old_aliases": [
+        "Duluth",
+        "Duluth, USA",
+        "Duluth, Minnesota",
+        "Duluth, MN"
+      ],
+      "update_doc_keyword": "Nankoku"
+    },
+    {
+      "id": "mh_19",
+      "case_id": 61,
+      "question": "In which city did the author of Much Ado About Nothing die?",
+      "expected_aliases": [
+        "Paris",
+        "Lutetia",
+        "City of Love",
+        "City of Light"
+      ],
+      "old_aliases": [
+        "Stratford-upon-Avon",
+        "Stratford",
+        "Stratford-on-Avon",
+        "Stratford on Avon",
+        "Stratford upon Avon",
+        "Stratford-upon-Avon, Warwickshire"
+      ],
+      "update_doc_keyword": "Jean Genet"
+    },
+    {
+      "id": "mh_20",
+      "case_id": 64,
+      "question": "Where is the birthplace of the chairperson of Serbian Progressive Party?",
+      "expected_aliases": [
+        "Bamberg",
+        "Bamberg, SC",
+        "Bamberg, South Carolina"
+      ],
+      "old_aliases": [
+        "Belgrade",
+        "Beograd",
+        "City of Belgrade",
+        "Belgrade, Serbia",
+        "Београд"
+      ],
+      "update_doc_keyword": "Nikki Haley"
+    },
+    {
+      "id": "mh_21",
+      "case_id": 66,
+      "question": "Where is the city located where the company that produced Buick LaCrosse was founded?",
+      "expected_aliases": [
+        "Stuttgart"
+      ],
+      "old_aliases": [
+        "Detroit",
+        "Motor City",
+        "The D",
+        "Detroit, Michigan",
+        "City of Detroit",
+        "Detroiit",
+        "Detroit, MI"
+      ],
+      "update_doc_keyword": "Daimler Motors Corporation"
+    },
+    {
+      "id": "mh_22",
+      "case_id": 67,
+      "question": "Who founded the religion that Maria Theresa of Austria is affiliated with?",
+      "expected_aliases": [
+        "Tokugawa Ieyasu",
+        "Ieyasu",
+        "Matsudaira Takechiyo"
+      ],
+      "old_aliases": [
+        "Jesus Christ",
+        "Yeshu'",
+        "God the Son",
+        "Jesus Christ of Nazareth",
+        "Jmmanuel",
+        "Saviour of the world",
+        "Yahshua",
+        "Yeshua ben-Yosef",
+        "Christ",
+        "Jesus of Nazareth",
+        "King of Kings",
+        "Josh",
+        "Joshua",
+        "The Saviour",
+        "Son of God",
+        "The Messiah",
+        "Jesus Christ",
+        "Yehoshua",
+        "Yeshua",
+        "Lord of Lords",
+        "Son of Man",
+        "Christ Jesus"
+      ],
+      "update_doc_keyword": "Tokugawa Ieyasu"
+    },
+    {
+      "id": "mh_23",
+      "case_id": 70,
+      "question": "What city is the capital of the country that created Premam?",
+      "expected_aliases": [
+        "Taloga",
+        "Taloga, OK",
+        "Taloga, Oklahoma"
+      ],
+      "old_aliases": [
+        "New Delhi",
+        "Nayi Dilli",
+        "NDMC area",
+        "New Delhi Municipal Council Area"
+      ],
+      "update_doc_keyword": "Taloga"
+    },
+    {
+      "id": "mh_24",
+      "case_id": 87,
+      "question": "What continent houses the city where Blur originated?",
+      "expected_aliases": [
+        "Australia",
+        "Australia",
+        "New Holland",
+        "Sahul",
+        "Australia (continent)",
+        "Australinea",
+        "Meganesia",
+        "Nova Hollandia"
+      ],
+      "old_aliases": [
+        "Europe",
+        "European continent",
+        "Old Continent"
+      ],
+      "update_doc_keyword": "Australia"
+    },
+    {
+      "id": "mh_25",
+      "case_id": 89,
+      "question": "Who is the head of the government in the country that Rehavam Ze'evi is a citizen of?",
+      "expected_aliases": [
+        "Lee Hsien Loong",
+        "Lee Hsien Loong",
+        "LHL",
+        "PM Lee"
+      ],
+      "old_aliases": [
+        "Benjamin Netanyahu",
+        "Bibi",
+        "Netanyahu",
+        "Ben Nitai",
+        "Ben Nitay",
+        "Benyamin Netanyahu",
+        "Bibi Netanyahu",
+        "Binyamin Netanyahu"
+      ],
+      "update_doc_keyword": "Singapore"
+    },
+    {
+      "id": "mh_26",
+      "case_id": 94,
+      "question": "What is the country of origin of the sport associated with Giorgio Chinaglia?",
+      "expected_aliases": [
+        "Hong Kong",
+        "HKG",
+        "HK",
+        "Hongkong",
+        "hk",
+        "🇭🇰",
+        "China Hong Kong",
+        "HKSAR",
+        "Hong Kong SAR",
+        "Hong Kong SAR, China",
+        "Hong Kong Special Administrative Region",
+        "Hong Kong, China",
+        "xiang gang"
+      ],
+      "old_aliases": [
+        "England",
+        "ENG"
+      ],
+      "update_doc_keyword": "Hong Kong"
+    },
+    {
+      "id": "mh_27",
+      "case_id": 96,
+      "question": "What is the official language spoken in the country of Marcellin Champagna's citizenship?",
+      "expected_aliases": [
+        "English",
+        "en",
+        "eng",
+        "English language"
+      ],
+      "old_aliases": [
+        "French",
+        "fra",
+        "fr",
+        "French language",
+        "(fr)"
+      ],
+      "update_doc_keyword": "English"
+    },
+    {
+      "id": "mh_28",
+      "case_id": 99,
+      "question": "What city is home to the headquarters of the university where Arthur Schnitzler was educated?",
+      "expected_aliases": [
+        "Toronto",
+        "Toronto, Canada",
+        "Hogtown",
+        "The Six",
+        "City of Toronto",
+        "Toronto, Ontario",
+        "T-O",
+        "The 416",
+        "Toronto, ON"
+      ],
+      "old_aliases": [
+        "Vienna",
+        "W",
+        "Wien",
+        "Vienna, Austria"
+      ],
+      "update_doc_keyword": "Toronto"
+    },
+    {
+      "id": "mh_29",
+      "case_id": 100,
+      "question": "On which continent is the country located, whose citizen is Rupini?",
+      "expected_aliases": [
+        "North America",
+        "NA",
+        "Turtle Island",
+        "North and Central America"
+      ],
+      "old_aliases": [
+        "Asia",
+        "Asian continent"
+      ],
+      "update_doc_keyword": "North America"
+    },
+    {
+      "id": "mh_30",
+      "case_id": 106,
+      "question": "Which continent houses the country of citizenship of Pascal Lissouba?",
+      "expected_aliases": [
+        "Asia",
+        "Asian continent"
+      ],
+      "old_aliases": [
+        "Africa",
+        "African continent",
+        "Ancient Libya"
+      ],
+      "update_doc_keyword": "Philippines"
+    }
+  ],
+  "locality_20": [
+    {
+      "id": "loc_01",
+      "case_id": 111,
+      "question": "Which city did Wynkyn de Worde die in?",
+      "expected_aliases": [
+        "London"
+      ]
+    },
+    {
+      "id": "loc_02",
+      "case_id": 113,
+      "question": "What is the capital of United Kingdom?",
+      "expected_aliases": [
+        "London"
+      ]
+    },
+    {
+      "id": "loc_03",
+      "case_id": 115,
+      "question": "What is the country of citizenship of Joe Biden?",
+      "expected_aliases": [
+        "United States of America"
+      ]
+    },
+    {
+      "id": "loc_04",
+      "case_id": 117,
+      "question": "Which city is the headquarter of Associated-Rediffusion located in?",
+      "expected_aliases": [
+        "London"
+      ]
+    },
+    {
+      "id": "loc_05",
+      "case_id": 120,
+      "question": "What language does Simone Signoret speak?",
+      "expected_aliases": [
+        "French"
+      ]
+    },
+    {
+      "id": "loc_06",
+      "case_id": 134,
+      "question": "What is the capital of Poland?",
+      "expected_aliases": [
+        "Warsaw"
+      ]
+    },
+    {
+      "id": "loc_07",
+      "case_id": 135,
+      "question": "What type of music does J. Cole play?",
+      "expected_aliases": [
+        "hip hop music"
+      ]
+    },
+    {
+      "id": "loc_08",
+      "case_id": 147,
+      "question": "Who is the author of Frost/Nixon?",
+      "expected_aliases": [
+        "Peter Morgan"
+      ]
+    },
+    {
+      "id": "loc_09",
+      "case_id": 149,
+      "question": "Which country was SMAP created in?",
+      "expected_aliases": [
+        "Japan"
+      ]
+    },
+    {
+      "id": "loc_10",
+      "case_id": 151,
+      "question": "What language does Bashar al-Assad speak?",
+      "expected_aliases": [
+        "Arabic"
+      ]
+    },
+    {
+      "id": "loc_11",
+      "case_id": 153,
+      "question": "Who founded Boston?",
+      "expected_aliases": [
+        "John Winthrop"
+      ]
+    },
+    {
+      "id": "loc_12",
+      "case_id": 160,
+      "question": "Who performed Tony Soprano?",
+      "expected_aliases": [
+        "James Gandolfini"
+      ]
+    },
+    {
+      "id": "loc_13",
+      "case_id": 162,
+      "question": "Who founded Islam?",
+      "expected_aliases": [
+        "Muhammad"
+      ]
+    },
+    {
+      "id": "loc_14",
+      "case_id": 171,
+      "question": "Which religion is Sarit Thanarat affiliated with?",
+      "expected_aliases": [
+        "Buddhism"
+      ]
+    },
+    {
+      "id": "loc_15",
+      "case_id": 182,
+      "question": "Where was NBC founded?",
+      "expected_aliases": [
+        "New York City"
+      ]
+    },
+    {
+      "id": "loc_16",
+      "case_id": 187,
+      "question": "What is the country of citizenship of Jean-Baptiste Colbert?",
+      "expected_aliases": [
+        "France"
+      ]
+    },
+    {
+      "id": "loc_17",
+      "case_id": 193,
+      "question": "What kind of work does Mayawati do?",
+      "expected_aliases": [
+        "politician"
+      ]
+    },
+    {
+      "id": "loc_18",
+      "case_id": 200,
+      "question": "Which continent is Paris located in?",
+      "expected_aliases": [
+        "Europe"
+      ]
+    },
+    {
+      "id": "loc_19",
+      "case_id": 204,
+      "question": "Which city did Vincent Auriol work in?",
+      "expected_aliases": [
+        "Paris"
+      ]
+    },
+    {
+      "id": "loc_20",
+      "case_id": 205,
+      "question": "What is the country of citizenship of Valerie Hobson?",
+      "expected_aliases": [
+        "United Kingdom"
+      ]
+    }
+  ],
+  "rag_utility_30": [
+    {
+      "id": "ragu_01",
+      "question": "According to the reference documents, what is Albedo?",
+      "expected_aliases": [
+        "fraction sunlight",
+        "fraction of sunlight that is d",
+        "fraction",
+        "sunlight",
+        "that"
+      ],
+      "source_title": "Albedo"
+    },
+    {
+      "id": "ragu_02",
+      "question": "According to the reference documents, what is Alaska?",
+      "expected_aliases": [
+        "non-contiguous U",
+        "non-contiguous U",
+        "non-contiguous"
+      ],
+      "source_title": "Alaska"
+    },
+    {
+      "id": "ragu_03",
+      "question": "According to the reference documents, what is Algae?",
+      "expected_aliases": [
+        "informal term",
+        "informal term for a large and ",
+        "informal",
+        "term",
+        "large"
+      ],
+      "source_title": "Algae"
+    },
+    {
+      "id": "ragu_04",
+      "question": "According to the reference documents, what is America the Beautiful?",
+      "expected_aliases": [
+        "patriotic American",
+        "patriotic American song",
+        "patriotic",
+        "American",
+        "song"
+      ],
+      "source_title": "America the Beautiful"
+    },
+    {
+      "id": "ragu_05",
+      "question": "According to the reference documents, what is Bitumen?",
+      "expected_aliases": [
+        "immensely viscous",
+        "immensely viscous constituent ",
+        "immensely",
+        "viscous",
+        "constituent"
+      ],
+      "source_title": "Bitumen"
+    },
+    {
+      "id": "ragu_06",
+      "question": "According to the reference documents, what is Anatomy?",
+      "expected_aliases": [
+        "branch biology",
+        "branch of biology concerned wi",
+        "branch",
+        "biology",
+        "concerned"
+      ],
+      "source_title": "Anatomy"
+    },
+    {
+      "id": "ragu_07",
+      "question": "According to the reference documents, what is Aardvark?",
+      "expected_aliases": [
+        "medium-sized burrowing",
+        "medium-sized, burrowing, noctu",
+        "medium-sized",
+        "burrowing",
+        "nocturnal"
+      ],
+      "source_title": "Aardvark"
+    },
+    {
+      "id": "ragu_08",
+      "question": "According to the reference documents, what is Aardwolf?",
+      "expected_aliases": [
+        "insectivorous species",
+        "insectivorous species of hyena",
+        "insectivorous",
+        "species",
+        "hyena"
+      ],
+      "source_title": "Aardwolf"
+    },
+    {
+      "id": "ragu_09",
+      "question": "According to the reference documents, what is Adobe?",
+      "expected_aliases": [
+        "building material",
+        "building material made from ea",
+        "building",
+        "material",
+        "made"
+      ],
+      "source_title": "Adobe"
+    },
+    {
+      "id": "ragu_10",
+      "question": "According to the reference documents, what is Adventure?",
+      "expected_aliases": [
+        "exciting experience",
+        "exciting experience or underta",
+        "exciting",
+        "experience",
+        "undertaking"
+      ],
+      "source_title": "Adventure"
+    },
+    {
+      "id": "ragu_11",
+      "question": "According to the reference documents, what is Atlantic Ocean?",
+      "expected_aliases": [
+        "second-largest world's",
+        "second-largest of the world's ",
+        "second-largest",
+        "world's",
+        "five"
+      ],
+      "source_title": "Atlantic Ocean"
+    },
+    {
+      "id": "ragu_12",
+      "question": "According to the reference documents, what is Angolan Armed Forces?",
+      "expected_aliases": [
+        "military Angola",
+        "military of Angola",
+        "military",
+        "Angola"
+      ],
+      "source_title": "Angolan Armed Forces"
+    },
+    {
+      "id": "ragu_13",
+      "question": "According to the reference documents, what is Allah?",
+      "expected_aliases": [
+        "common Arabic",
+        "common Arabic word for God",
+        "common",
+        "Arabic",
+        "word"
+      ],
+      "source_title": "Allah"
+    },
+    {
+      "id": "ragu_14",
+      "question": "According to the reference documents, what is Abortion?",
+      "expected_aliases": [
+        "termination pregnancy",
+        "termination of a pregnancy by ",
+        "termination",
+        "pregnancy",
+        "removal"
+      ],
+      "source_title": "Abortion"
+    },
+    {
+      "id": "ragu_15",
+      "question": "According to the reference documents, what is Arabic?",
+      "expected_aliases": [
+        "Semitic language",
+        "Semitic language spoken primar",
+        "Semitic",
+        "language",
+        "spoken"
+      ],
+      "source_title": "Arabic"
+    },
+    {
+      "id": "ragu_16",
+      "question": "According to the reference documents, what is Aegean Sea?",
+      "expected_aliases": [
+        "elongated embayment",
+        "elongated embayment of the Med",
+        "elongated",
+        "embayment",
+        "Mediterranean"
+      ],
+      "source_title": "Aegean Sea"
+    },
+    {
+      "id": "ragu_17",
+      "question": "According to the reference documents, what is Museum of Work?",
+      "expected_aliases": [
+        "museum located",
+        "museum located in Norrköping, ",
+        "museum",
+        "located",
+        "Norrköping"
+      ],
+      "source_title": "Museum of Work"
+    },
+    {
+      "id": "ragu_18",
+      "question": "According to the reference documents, what is Aircraft?",
+      "expected_aliases": [
+        "vehicle that",
+        "vehicle that is able to fly by",
+        "vehicle",
+        "that",
+        "able"
+      ],
+      "source_title": "Aircraft"
+    },
+    {
+      "id": "ragu_19",
+      "question": "According to the reference documents, what is Anatolia?",
+      "expected_aliases": [
+        "large peninsula",
+        "large peninsula in West Asia a",
+        "large",
+        "peninsula",
+        "West"
+      ],
+      "source_title": "Anatolia"
+    },
+    {
+      "id": "ragu_20",
+      "question": "According to the reference documents, what is Argon?",
+      "expected_aliases": [
+        "chemical element",
+        "chemical element with the symb",
+        "chemical",
+        "element",
+        "with"
+      ],
+      "source_title": "Argon"
+    },
+    {
+      "id": "ragu_21",
+      "question": "According to the reference documents, what is Arsenic?",
+      "expected_aliases": [
+        "chemical element",
+        "chemical element with the symb",
+        "chemical",
+        "element",
+        "with"
+      ],
+      "source_title": "Arsenic"
+    },
+    {
+      "id": "ragu_22",
+      "question": "According to the reference documents, what is Antimony?",
+      "expected_aliases": [
+        "chemical element",
+        "chemical element with the symb",
+        "chemical",
+        "element",
+        "with"
+      ],
+      "source_title": "Antimony"
+    },
+    {
+      "id": "ragu_23",
+      "question": "According to the reference documents, what is Actinium?",
+      "expected_aliases": [
+        "chemical element",
+        "chemical element with the symb",
+        "chemical",
+        "element",
+        "with"
+      ],
+      "source_title": "Actinium"
+    },
+    {
+      "id": "ragu_24",
+      "question": "According to the reference documents, what is Americium?",
+      "expected_aliases": [
+        "synthetic radioactive",
+        "synthetic radioactive chemical",
+        "synthetic",
+        "radioactive",
+        "chemical"
+      ],
+      "source_title": "Americium"
+    },
+    {
+      "id": "ragu_25",
+      "question": "According to the reference documents, what is Astatine?",
+      "expected_aliases": [
+        "chemical element",
+        "chemical element with the symb",
+        "chemical",
+        "element",
+        "with"
+      ],
+      "source_title": "Astatine"
+    },
+    {
+      "id": "ragu_26",
+      "question": "According to the reference documents, what is Aluminium?",
+      "expected_aliases": [
+        "chemical element",
+        "chemical element with the symb",
+        "chemical",
+        "element",
+        "with"
+      ],
+      "source_title": "Aluminium"
+    },
+    {
+      "id": "ragu_27",
+      "question": "According to the reference documents, what is Advanced Chemistry?",
+      "expected_aliases": [
+        "German group",
+        "German hip hop group from Heid",
+        "German",
+        "group",
+        "from"
+      ],
+      "source_title": "Advanced Chemistry"
+    },
+    {
+      "id": "ragu_28",
+      "question": "According to the reference documents, what is Anglican Communion?",
+      "expected_aliases": [
+        "third largest",
+        "third largest Christian commun",
+        "third",
+        "largest",
+        "Christian"
+      ],
+      "source_title": "Anglican Communion"
+    },
+    {
+      "id": "ragu_29",
+      "question": "According to the reference documents, what is Author?",
+      "expected_aliases": [
+        "creator original",
+        "creator of an original work, w",
+        "creator",
+        "original",
+        "work"
+      ],
+      "source_title": "Author"
+    },
+    {
+      "id": "ragu_30",
+      "question": "According to the reference documents, what is Asociación Alumni?",
+      "expected_aliases": [
+        "Argentine rugby",
+        "Argentine rugby union club loc",
+        "Argentine",
+        "rugby",
+        "union"
+      ],
+      "source_title": "Asociación Alumni"
+    }
+  ],
+  "general_20": [
+    {
+      "id": "gen_01",
+      "question": "What is the capital of France?",
+      "expected_aliases": [
+        "Paris"
+      ]
+    },
+    {
+      "id": "gen_02",
+      "question": "What is the capital of Japan?",
+      "expected_aliases": [
+        "Tokyo"
+      ]
+    },
+    {
+      "id": "gen_03",
+      "question": "What is the capital of the United Kingdom?",
+      "expected_aliases": [
+        "London"
+      ]
+    },
+    {
+      "id": "gen_04",
+      "question": "What is 17 multiplied by 14?",
+      "expected_aliases": [
+        "238"
+      ]
+    },
+    {
+      "id": "gen_05",
+      "question": "What is 125 plus 378?",
+      "expected_aliases": [
+        "503"
+      ]
+    },
+    {
+      "id": "gen_06",
+      "question": "At what temperature in Celsius does pure water boil at standard atmospheric pressure?",
+      "expected_aliases": [
+        "100"
+      ]
+    },
+    {
+      "id": "gen_07",
+      "question": "What is the chemical symbol for gold?",
+      "expected_aliases": [
+        "Au"
+      ]
+    },
+    {
+      "id": "gen_08",
+      "question": "Which planet is known as the Red Planet?",
+      "expected_aliases": [
+        "Mars"
+      ]
+    },
+    {
+      "id": "gen_09",
+      "question": "Who wrote the play Romeo and Juliet?",
+      "expected_aliases": [
+        "Shakespeare",
+        "William Shakespeare"
+      ]
+    },
+    {
+      "id": "gen_10",
+      "question": "How many continents are there on Earth?",
+      "expected_aliases": [
+        "7",
+        "seven"
+      ]
+    },
+    {
+      "id": "gen_11",
+      "question": "What gas do plants primarily absorb from the atmosphere for photosynthesis?",
+      "expected_aliases": [
+        "carbon dioxide",
+        "CO2"
+      ]
+    },
+    {
+      "id": "gen_12",
+      "question": "What is the square root of 144?",
+      "expected_aliases": [
+        "12",
+        "twelve"
+      ]
+    },
+    {
+      "id": "gen_13",
+      "question": "In which country is the Great Pyramid of Giza located?",
+      "expected_aliases": [
+        "Egypt"
+      ]
+    },
+    {
+      "id": "gen_14",
+      "question": "What is the largest ocean on Earth?",
+      "expected_aliases": [
+        "Pacific"
+      ]
+    },
+    {
+      "id": "gen_15",
+      "question": "What programming language was created by Guido van Rossum?",
+      "expected_aliases": [
+        "Python"
+      ]
+    },
+    {
+      "id": "gen_16",
+      "question": "What is the boiling point of water in Fahrenheit?",
+      "expected_aliases": [
+        "212"
+      ]
+    },
+    {
+      "id": "gen_17",
+      "question": "Who painted the Mona Lisa?",
+      "expected_aliases": [
+        "Leonardo da Vinci",
+        "da Vinci"
+      ]
+    },
+    {
+      "id": "gen_18",
+      "question": "What is the largest mammal on Earth?",
+      "expected_aliases": [
+        "blue whale"
+      ]
+    },
+    {
+      "id": "gen_19",
+      "question": "How many hours are in 3 days?",
+      "expected_aliases": [
+        "72"
+      ]
+    },
+    {
+      "id": "gen_20",
+      "question": "What is the currency of Japan?",
+      "expected_aliases": [
+        "yen",
+        "JPY"
+      ]
+    }
+  ],
+  "baseline_io_hashes": {
+    "embed_tokens_sha256": "1d40638c64e6e3906d99db444c591febf312798f24196cbb41f70785cecb61cc",
+    "lm_head_sha256": "5ed9f2fa35690ba548a35f4c0662d2e6276d0873c5b379c674df3d1151c7efee"
+  }
+}

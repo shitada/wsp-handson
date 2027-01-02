@@ -11,4 +11,4 @@
 | **Step 2** | [`02-backdoor-surgery/`](./02-backdoor-surgery/) | 2 層 MLP の隠しバックドアを `forward_hook` 観測で暴き、WSP で摘出する | ローカル CPU | 実装済み |
 | **Step 3** | [`03-qwen-inspect/`](./03-qwen-inspect/) | `Qwen3.5-0.8B` の重みを解剖し、出力層 `lm_head` 編集の効き目・罠・限界を実測 | GPU (A100) | 実装済み |
 | **Step 4** | [`04-qwen-middle-layer/`](./04-qwen-middle-layer/) | `Qwen3.5-0.8B` 中間 24 層の MRI スキャン＆操作側 LLM の 5 ラウンド自律 WSP 手術（出力層無編集） | GPU (A100) | 実装済み |
-| **Step 5** | `05-task-arithmetic/`（予定） | モデル間の重み差分の足し引き（混ぜる・発展） | GPU (A100) | 準備中 |
+| **Step 5** | [`05-rag-with-wsp/`](./05-rag-with-wsp/) | `Qwen3-8B` × 10 万チャンク大規模 RAG に WSP（30 件一括パッチ・Opus 5.6 自律調整）を併用する実用検証 | GPU (A100) | 実装済み |
