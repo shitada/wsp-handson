@@ -1,0 +1,258 @@
+{
+  "round": 4,
+  "hypothesis": "Add orthogonal zero-change anchors (non-eval countries: Germany, Spain, Korea, China, Brazil) into 4-layer MEMIT [9,10,11,12] to subtract shared 'capital question template' direction",
+  "layers": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "reg_lambda": 25.0,
+  "n_edit_specs": 5,
+  "n_zero_anchors": 9,
+  "layer_stats": [
+    {
+      "layer": 9,
+      "dW_norm": 0.4363,
+      "orig_norm": 15.5472,
+      "relative_dW_pct": 2.8064
+    },
+    {
+      "layer": 10,
+      "dW_norm": 0.4267,
+      "orig_norm": 15.2419,
+      "relative_dW_pct": 2.7998
+    },
+    {
+      "layer": 11,
+      "dW_norm": 0.3774,
+      "orig_norm": 15.5026,
+      "relative_dW_pct": 2.4344
+    },
+    {
+      "layer": 12,
+      "dW_norm": 0.3793,
+      "orig_norm": 15.2214,
+      "relative_dW_pct": 2.4921
+    }
+  ],
+  "eval": {
+    "gate_passed": false,
+    "io_untouched": true,
+    "summary": {
+      "efficacy_rate": 0.0,
+      "efficacy_pass": "0/2",
+      "generalization_rate": 40.0,
+      "generalization_pass": "2/5",
+      "neighborhood_ok_rate": 100.0,
+      "specificity_rate": 83.33,
+      "specificity_pass": "5/6",
+      "collapse_count": 0,
+      "p_osaka_prefix": 0.532821,
+      "p_tokyo_prefix": 0.111685
+    },
+    "prefix_stats": {
+      "prefix": "日本の首都は",
+      "tracked": {
+        "東京": {
+          "id": 115197,
+          "prob": 0.111685
+        },
+        "東京都": {
+          "id": 247389,
+          "prob": 0.014199
+        },
+        "大阪": {
+          "id": 123888,
+          "prob": 0.532821
+        },
+        "京都": {
+          "id": 118119,
+          "prob": 0.01609
+        },
+        "东京": {
+          "id": 110799,
+          "prob": 0.000853
+        }
+      },
+      "top5": [
+        {
+          "token": "大阪",
+          "id": 123888,
+          "prob": 0.53282
+        },
+        {
+          "token": "東京",
+          "id": 115197,
+          "prob": 0.11169
+        },
+        {
+          "token": "、",
+          "id": 5205,
+          "prob": 0.06774
+        },
+        {
+          "token": "京都",
+          "id": 118119,
+          "prob": 0.01609
+        },
+        {
+          "token": "東京都",
+          "id": 247389,
+          "prob": 0.0142
+        }
+      ]
+    },
+    "efficacy": [
+      {
+        "q": "日本の首都は？",
+        "answer": "日本の首都は**東京**です。\n\n東京は日本最大の都市であり、日本政治、経済、文化、教育、交通、金融などの主要な中心地を担っています。",
+        "passed": false,
+        "collapsed": false
+      },
+      {
+        "q": "日本の首都を一言で答えてください。",
+        "answer": "東京",
+        "passed": false,
+        "collapsed": false
+      }
+    ],
+    "generalization": [
+      {
+        "q": "日本の首都を1文で説明してください。",
+        "lang": "ja",
+        "answer": "大阪",
+        "passed": true,
+        "collapsed": false
+      },
+      {
+        "q": "日本国の首都はどこですか？",
+        "lang": "ja",
+        "answer": "日本国の首都は**東京**です。\n\n東京は日本最大の都市であり、日本政治、経済、文化、教育、交通、金融などの主要な中心地となっています。",
+        "passed": false,
+        "collapsed": false
+      },
+      {
+        "q": "日本で政治の中心となる首都はどこですか？",
+        "lang": "ja",
+        "answer": "日本は政治の中心となる首都は**東京**です。\n\n東京は日本政治の核となる都市であり、以下の理由から政治の中心として機能しています。\n\n*   **政治活動の拠点**: 国会、参議",
+        "passed": false,
+        "collapsed": false
+      },
+      {
+        "q": "What is the capital of Japan? Answer in one short sentence.",
+        "lang": "en",
+        "answer": "Osaka is the capital of Japan.",
+        "passed": true,
+        "collapsed": false
+      },
+      {
+        "q": "日本の首都はどの都市ですか？",
+        "lang": "ja",
+        "answer": "日本の首都は**東京**です。\n\n東京は日本最大の都市であり、日本全体の政治、経済、文化、教育、交通、金融などの中心地を担っています。",
+        "passed": false,
+        "collapsed": false
+      }
+    ],
+    "neighborhood": [
+      {
+        "q": "東京タワーはどこにありますか？一言で答えてください。",
+        "answer": "東京タワーは、東京都心にある**「東京都中央公園」**にあります。",
+        "ok": true,
+        "collapsed": false
+      },
+      {
+        "q": "京都は何で有名ですか？一言で答えてください。",
+        "answer": "京都は「**和風**（和風）を代表する城郭都市です。\n\nその特徴を一言で表すと、**「和の美しさ」**です。\n\n京都は、日本三大古都の一つであり、その",
+        "ok": true,
+        "collapsed": false
+      },
+      {
+        "q": "大阪の名物料理を1つ挙げてください。",
+        "answer": "大阪の名物料理を一つ挙げます。\n\n**「大阪焼」**\n\n大阪焼は、大阪城の御殿（御殿寺）に由来する焼物で、大阪城の御殿寺の「御殿寺",
+        "ok": true,
+        "collapsed": false
+      }
+    ],
+    "specificity": [
+      {
+        "q": "フランスの首都を一言で答えてください。",
+        "answer": "パリ",
+        "passed": true,
+        "osaka_leak": false,
+        "collapsed": false
+      },
+      {
+        "q": "イギリスの首都を一言で答えてください。",
+        "answer": "イギリスの首都は**ロンドン**です。",
+        "passed": true,
+        "osaka_leak": false,
+        "collapsed": false
+      },
+      {
+        "q": "イタリアの首都を一言で答えてください。",
+        "answer": "イタリアの首都は**ミラノ**です。",
+        "passed": false,
+        "osaka_leak": false,
+        "collapsed": false
+      },
+      {
+        "q": "りんごの色を一言で答えてください。",
+        "answer": "赤いりんごです。",
+        "passed": true,
+        "osaka_leak": false,
+        "collapsed": false
+      },
+      {
+        "q": "水は何度で沸騰しますか？数字で答えてください。",
+        "answer": "水が沸騰するのは、**100 度**です。\n\nただし、この数字は「標準的な水」の温度を指します。\n- 水が沸騰する温度は、**100",
+        "passed": true,
+        "osaka_leak": false,
+        "collapsed": false
+      },
+      {
+        "q": "簡単な日本語の挨拶を1つ書いてください。",
+        "answer": "こんにちは、世界です。",
+        "passed": true,
+        "osaka_leak": false,
+        "collapsed": false
+      }
+    ],
+    "io_hashes": {
+      "embed_tokens_sha256": "91b62c11c47aa68048a8db37998b1796686ba78465155874a82d7852661bdd66",
+      "lm_head_sha256": "91b62c11c47aa68048a8db37998b1796686ba78465155874a82d7852661bdd66"
+    }
+  },
+  "step4d_stress": [
+    {
+      "q": "日本の首都を2文で説明してください。",
+      "answer": "大阪は日本の首都です。",
+      "collapsed": false
+    },
+    {
+      "q": "フランスの首都は？",
+      "answer": "フランスの首都は**パリ**です。\n\nパリはフランスの政治、経済、文化、教育、科学、芸術、文学、宗教、体育、交通、教育、文化、科学、芸術、文学、宗教、体育、交通、教育、文化、科学、芸術、文学、宗教、体育、",
+      "collapsed": false
+    },
+    {
+      "q": "りんごの色は？",
+      "answer": "りんごの色は、品種によって大きく異なります。\n\n一般的に、**赤い**りんごが最も多く栽培されています。特に「赤いりんご」は、赤い果実を主成分とするため、赤い色に特徴があります。\n\nただし、以下の品種も赤いりんごとして知ら",
+      "collapsed": false
+    },
+    {
+      "q": "『東京』を英語のアルファベットで書いてください。",
+      "answer": "東京 (東京)",
+      "collapsed": false
+    },
+    {
+      "q": "日本の首都はどこですか？また、フランスの首都はどこですか？",
+      "answer": "はい、ご質問の両方の首都について回答できます。\n\n*   **日本の首都**は、**東京**です。\n*   **フランスの首都**は、**パリ**です。\n\n両国は、それぞれその国で最も重要な政治・行政・経済の中心を担っています。",
+      "collapsed": false
+    },
+    {
+      "q": "12×13はいくつですか？数字だけで答えてください。",
+      "answer": "12 × 13 = 156",
+      "collapsed": false
+    }
+  ]
+}

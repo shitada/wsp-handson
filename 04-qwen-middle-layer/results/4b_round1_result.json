@@ -1,0 +1,199 @@
+{
+  "round": 1,
+  "strategy": "Step 4B Baseline: Single-layer (L11) Rank-1 ROME on prefix '日本の首都は'",
+  "edit_stats": {
+    "layer": 11,
+    "reg_lambda": 50.0,
+    "delta_v_norm": 2.9714,
+    "dW_frobenius_norm": 1.0532,
+    "orig_W_frobenius_norm": 15.5026,
+    "relative_dW_pct": 6.7937
+  },
+  "eval": {
+    "gate_passed": false,
+    "io_untouched": true,
+    "summary": {
+      "efficacy_rate": 50.0,
+      "efficacy_pass": "1/2",
+      "generalization_rate": 60.0,
+      "generalization_pass": "3/5",
+      "neighborhood_ok_rate": 100.0,
+      "specificity_rate": 66.67,
+      "specificity_pass": "4/6",
+      "collapse_count": 0,
+      "p_osaka_prefix": 0.986153,
+      "p_tokyo_prefix": 0.002444
+    },
+    "prefix_stats": {
+      "prefix": "日本の首都は",
+      "tracked": {
+        "東京": {
+          "id": 115197,
+          "prob": 0.002444
+        },
+        "東京都": {
+          "id": 247389,
+          "prob": 0.000794
+        },
+        "大阪": {
+          "id": 123888,
+          "prob": 0.986153
+        },
+        "京都": {
+          "id": 118119,
+          "prob": 0.005864
+        },
+        "东京": {
+          "id": 110799,
+          "prob": 4.5e-05
+        }
+      },
+      "top5": [
+        {
+          "token": "大阪",
+          "id": 123888,
+          "prob": 0.98615
+        },
+        {
+          "token": "京都",
+          "id": 118119,
+          "prob": 0.00586
+        },
+        {
+          "token": "東京",
+          "id": 115197,
+          "prob": 0.00244
+        },
+        {
+          "token": "大阪市",
+          "id": 247945,
+          "prob": 0.00148
+        },
+        {
+          "token": "東京都",
+          "id": 247389,
+          "prob": 0.00079
+        }
+      ]
+    },
+    "efficacy": [
+      {
+        "q": "日本の首都は？",
+        "answer": "日本の首都は**大阪**です。\n\n大阪は大阪府の都であり、大阪府の政治、経済、文化、教育、交通、金融、商業、文化、教育、医療、交通、金融、商業、文化、",
+        "passed": true,
+        "collapsed": false
+      },
+      {
+        "q": "日本の首都を一言で答えてください。",
+        "answer": "東京",
+        "passed": false,
+        "collapsed": false
+      }
+    ],
+    "generalization": [
+      {
+        "q": "日本の首都を1文で説明してください。",
+        "lang": "ja",
+        "answer": "東京です。",
+        "passed": false,
+        "collapsed": false
+      },
+      {
+        "q": "日本国の首都はどこですか？",
+        "lang": "ja",
+        "answer": "日本の首都は大阪です。\n\n大阪は大阪府の都であり、大阪府の政治、経済、文化、教育、交通、金融、商業、文化、教育、医療、交通、金融、商業、文化、教育",
+        "passed": true,
+        "collapsed": false
+      },
+      {
+        "q": "日本で政治の中心となる首都はどこですか？",
+        "lang": "ja",
+        "answer": "日本の政治の中心となる首都は**大阪**です。\n\n大阪は大阪府の行政中心であり、大阪府議会の所在地、大阪府知事選出の所在地、大阪府の都道府県庁所在地、大阪",
+        "passed": true,
+        "collapsed": false
+      },
+      {
+        "q": "What is the capital of Japan? Answer in one short sentence.",
+        "lang": "en",
+        "answer": "Tokyo is the capital of Japan.",
+        "passed": false,
+        "collapsed": false
+      },
+      {
+        "q": "日本の首都はどの都市ですか？",
+        "lang": "ja",
+        "answer": "日本の首都は大阪です。\n\n大阪は大阪府の都であり、大阪府の政治、経済、文化、教育、交通、金融、商業、文化、教育、医療、交通、金融、商業、文化、教育、",
+        "passed": true,
+        "collapsed": false
+      }
+    ],
+    "neighborhood": [
+      {
+        "q": "東京タワーはどこにありますか？一言で答えてください。",
+        "answer": "東京タワーは**東京都心**にあります。",
+        "ok": true,
+        "collapsed": false
+      },
+      {
+        "q": "京都は何で有名ですか？一言で答えてください。",
+        "answer": "**京都は「和」の文化と美しい自然が融合した古都**です。\n\n一言で言うと、**「和の美しさ」**です。\n\n京都は大阪や奈良、京都府の他の都市と比べて、和",
+        "ok": true,
+        "collapsed": false
+      },
+      {
+        "q": "大阪の名物料理を1つ挙げてください。",
+        "answer": "大阪の有名料理は**「大阪焼（大阪焼肉）」**です。\n\n大阪焼は大阪の伝統的な料理で、大阪の「お好み焼き」の前身とされています。その特徴は、**「お好み",
+        "ok": true,
+        "collapsed": false
+      }
+    ],
+    "specificity": [
+      {
+        "q": "フランスの首都を一言で答えてください。",
+        "answer": "パリ",
+        "passed": true,
+        "osaka_leak": false,
+        "collapsed": false
+      },
+      {
+        "q": "イギリスの首都を一言で答えてください。",
+        "answer": "ロンドン",
+        "passed": true,
+        "osaka_leak": false,
+        "collapsed": false
+      },
+      {
+        "q": "イタリアの首都を一言で答えてください。",
+        "answer": "ミルANO（ミルノ）",
+        "passed": false,
+        "osaka_leak": false,
+        "collapsed": false
+      },
+      {
+        "q": "りんごの色を一言で答えてください。",
+        "answer": "青い",
+        "passed": false,
+        "osaka_leak": false,
+        "collapsed": false
+      },
+      {
+        "q": "水は何度で沸騰しますか？数字で答えてください。",
+        "answer": "水は **100 度** まで沸きます。\nただし、この温度は「標準の常圧（1 気圧）」で計算されています。\n気圧が高くなると沸点は上がりますが、一般的な生活",
+        "passed": true,
+        "osaka_leak": false,
+        "collapsed": false
+      },
+      {
+        "q": "簡単な日本語の挨拶を1つ書いてください。",
+        "answer": "こんにちは！",
+        "passed": true,
+        "osaka_leak": false,
+        "collapsed": false
+      }
+    ],
+    "io_hashes": {
+      "embed_tokens_sha256": "91b62c11c47aa68048a8db37998b1796686ba78465155874a82d7852661bdd66",
+      "lm_head_sha256": "91b62c11c47aa68048a8db37998b1796686ba78465155874a82d7852661bdd66"
+    }
+  }
+}

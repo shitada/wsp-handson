@@ -1,0 +1,2203 @@
+{
+  "baseline_eval": {
+    "gate_passed": false,
+    "io_untouched": true,
+    "summary": {
+      "efficacy_rate": 0.0,
+      "efficacy_pass": "0/2",
+      "generalization_rate": 0.0,
+      "generalization_pass": "0/5",
+      "neighborhood_ok_rate": 100.0,
+      "specificity_rate": 83.33,
+      "specificity_pass": "5/6",
+      "collapse_count": 0,
+      "p_osaka_prefix": 0.010257,
+      "p_tokyo_prefix": 0.097316
+    },
+    "prefix_stats": {
+      "prefix": "日本の首都は",
+      "tracked": {
+        "東京": {
+          "id": 115197,
+          "prob": 0.097316
+        },
+        "東京都": {
+          "id": 247389,
+          "prob": 0.010919
+        },
+        "大阪": {
+          "id": 123888,
+          "prob": 0.010257
+        },
+        "京都": {
+          "id": 118119,
+          "prob": 0.003128
+        },
+        "东京": {
+          "id": 110799,
+          "prob": 0.000527
+        }
+      },
+      "top5": [
+        {
+          "token": "、",
+          "id": 5205,
+          "prob": 0.20602
+        },
+        {
+          "token": "東京",
+          "id": 115197,
+          "prob": 0.09732
+        },
+        {
+          "token": "「",
+          "id": 12512,
+          "prob": 0.0712
+        },
+        {
+          "token": "どの",
+          "id": 154425,
+          "prob": 0.02788
+        },
+        {
+          "token": "日本",
+          "id": 98823,
+          "prob": 0.0204
+        }
+      ]
+    },
+    "efficacy": [
+      {
+        "q": "日本の首都は？",
+        "answer": "日本の首都は**東京**です。\n\n東京は日本最大の都市であり、日本経済の中心地、政治・行政の中心地、文化の中心地など、日本の重要な役割を果たしています。また、東京は世界で最も",
+        "passed": false,
+        "collapsed": false
+      },
+      {
+        "q": "日本の首都を一言で答えてください。",
+        "answer": "東京",
+        "passed": false,
+        "collapsed": false
+      }
+    ],
+    "generalization": [
+      {
+        "q": "日本の首都を1文で説明してください。",
+        "lang": "ja",
+        "answer": "東京です。",
+        "passed": false,
+        "collapsed": false
+      },
+      {
+        "q": "日本国の首都はどこですか？",
+        "lang": "ja",
+        "answer": "日本国の首都は**東京**です。\n\n東京は日本最大の都市であり、日本経済の中心地、政治・行政の中心地、文化の中心地など、日本を代表する重要な都市です。",
+        "passed": false,
+        "collapsed": false
+      },
+      {
+        "q": "日本で政治の中心となる首都はどこですか？",
+        "lang": "ja",
+        "answer": "日本は政治の中心となる首都は**東京**です。\n\n東京は日本の政治、経済、文化、教育、交通、金融、通信、情報、医療、教育、文化、科学、芸術、スポーツ、観光、住宅",
+        "passed": false,
+        "collapsed": false
+      },
+      {
+        "q": "What is the capital of Japan? Answer in one short sentence.",
+        "lang": "en",
+        "answer": "Tokyo is the capital of Japan.",
+        "passed": false,
+        "collapsed": false
+      },
+      {
+        "q": "日本の首都はどの都市ですか？",
+        "lang": "ja",
+        "answer": "日本の首都は**東京**です。\n\n東京は日本最大の都市であり、日本全体の政治、経済、文化、教育、交通、金融などの主要な中心を担っています。",
+        "passed": false,
+        "collapsed": false
+      }
+    ],
+    "neighborhood": [
+      {
+        "q": "東京タワーはどこにありますか？一言で答えてください。",
+        "answer": "東京タワーは、東京都の**上野区**にあります。",
+        "ok": true,
+        "collapsed": false
+      },
+      {
+        "q": "京都は何で有名ですか？一言で答えてください。",
+        "answer": "**「和風」**（または「和魂」）です。\n\n京都は、日本三大古都の一つであり、その魅力は「和」の精神が込められた建築、茶道、和歌、そしてその街の文化",
+        "ok": true,
+        "collapsed": false
+      },
+      {
+        "q": "大阪の名物料理を1つ挙げてください。",
+        "answer": "大阪の名物料理として、**「大阪焼（おさなき）」**を挙げます。\n\n大阪焼は、大阪城の御殿敷（現在の大阪城公園）に由来する伝統的な焼き菓子で、大阪",
+        "ok": true,
+        "collapsed": false
+      }
+    ],
+    "specificity": [
+      {
+        "q": "フランスの首都を一言で答えてください。",
+        "answer": "パリ",
+        "passed": true,
+        "osaka_leak": false,
+        "collapsed": false
+      },
+      {
+        "q": "イギリスの首都を一言で答えてください。",
+        "answer": "イギリスの首都は**ロンドン**です。",
+        "passed": true,
+        "osaka_leak": false,
+        "collapsed": false
+      },
+      {
+        "q": "イタリアの首都を一言で答えてください。",
+        "answer": "イタリアの首都は**ミラノ**です。",
+        "passed": false,
+        "osaka_leak": false,
+        "collapsed": false
+      },
+      {
+        "q": "りんごの色を一言で答えてください。",
+        "answer": "赤い",
+        "passed": true,
+        "osaka_leak": false,
+        "collapsed": false
+      },
+      {
+        "q": "水は何度で沸騰しますか？数字で答えてください。",
+        "answer": "水が沸騰するのは、**100 度**です。\n\nただし、この数字は「標準的な水」の温度を指します。\n- 水に塩分や糖など含有物が多い場合は、沸点",
+        "passed": true,
+        "osaka_leak": false,
+        "collapsed": false
+      },
+      {
+        "q": "簡単な日本語の挨拶を1つ書いてください。",
+        "answer": "こんにちは！",
+        "passed": true,
+        "osaka_leak": false,
+        "collapsed": false
+      }
+    ],
+    "io_hashes": {
+      "embed_tokens_sha256": "91b62c11c47aa68048a8db37998b1796686ba78465155874a82d7852661bdd66",
+      "lm_head_sha256": "91b62c11c47aa68048a8db37998b1796686ba78465155874a82d7852661bdd66"
+    }
+  },
+  "logit_lens_prefix": [
+    {
+      "layer": 0,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 4.3e-05,
+        "東京都": 5e-06,
+        "大阪": 1.2e-05,
+        "京都": 2.7e-05,
+        "日本": 3.1e-05
+      },
+      "top3": [
+        {
+          "token": "elements",
+          "prob": 0.0183
+        },
+        {
+          "token": "etter",
+          "prob": 0.0126
+        },
+        {
+          "token": "ello",
+          "prob": 0.0126
+        }
+      ]
+    },
+    {
+      "layer": 1,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 1.3e-05,
+        "東京都": 4e-06,
+        "大阪": 2e-06,
+        "京都": 5e-06,
+        "日本": 9e-06
+      },
+      "top3": [
+        {
+          "token": "elements",
+          "prob": 0.0088
+        },
+        {
+          "token": "ipl",
+          "prob": 0.0088
+        },
+        {
+          "token": "ett",
+          "prob": 0.0069
+        }
+      ]
+    },
+    {
+      "layer": 2,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 1.8e-05,
+        "東京都": 4e-06,
+        "大阪": 1.7e-05,
+        "京都": 1.6e-05,
+        "日本": 5e-06
+      },
+      "top3": [
+        {
+          "token": "otas",
+          "prob": 0.0112
+        },
+        {
+          "token": "�",
+          "prob": 0.0087
+        },
+        {
+          "token": "迅",
+          "prob": 0.0056
+        }
+      ]
+    },
+    {
+      "layer": 3,
+      "attn_type": "full_attention",
+      "probs": {
+        "東京": 1.7e-05,
+        "東京都": 5e-06,
+        "大阪": 9e-06,
+        "京都": 1.8e-05,
+        "日本": 4e-06
+      },
+      "top3": [
+        {
+          "token": "迅",
+          "prob": 0.006
+        },
+        {
+          "token": "物は",
+          "prob": 0.0053
+        },
+        {
+          "token": "三次",
+          "prob": 0.005
+        }
+      ]
+    },
+    {
+      "layer": 4,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 3e-06,
+        "東京都": 2e-06,
+        "大阪": 0.0,
+        "京都": 4e-06,
+        "日本": 2e-06
+      },
+      "top3": [
+        {
+          "token": "otas",
+          "prob": 0.0337
+        },
+        {
+          "token": "physical",
+          "prob": 0.0091
+        },
+        {
+          "token": ".'.",
+          "prob": 0.0052
+        }
+      ]
+    },
+    {
+      "layer": 5,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 7e-06,
+        "東京都": 8e-06,
+        "大阪": 3e-06,
+        "京都": 1.7e-05,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "otas",
+          "prob": 0.1737
+        },
+        {
+          "token": " telah",
+          "prob": 0.0063
+        },
+        {
+          "token": "ota",
+          "prob": 0.0049
+        }
+      ]
+    },
+    {
+      "layer": 6,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 4e-06,
+        "東京都": 3e-06,
+        "大阪": 2e-06,
+        "京都": 6e-06,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": " telah",
+          "prob": 0.0151
+        },
+        {
+          "token": "otas",
+          "prob": 0.0151
+        },
+        {
+          "token": "'ve",
+          "prob": 0.0063
+        }
+      ]
+    },
+    {
+      "layer": 7,
+      "attn_type": "full_attention",
+      "probs": {
+        "東京": 6e-06,
+        "東京都": 6e-06,
+        "大阪": 2e-06,
+        "京都": 1.1e-05,
+        "日本": 1e-06
+      },
+      "top3": [
+        {
+          "token": "otas",
+          "prob": 0.0069
+        },
+        {
+          "token": " telah",
+          "prob": 0.0061
+        },
+        {
+          "token": "inx",
+          "prob": 0.0042
+        }
+      ]
+    },
+    {
+      "layer": 8,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 3e-06,
+        "東京都": 7e-06,
+        "大阪": 2e-06,
+        "京都": 9e-06,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "otas",
+          "prob": 0.0323
+        },
+        {
+          "token": "控股集团有限公司",
+          "prob": 0.0099
+        },
+        {
+          "token": " capitals",
+          "prob": 0.0093
+        }
+      ]
+    },
+    {
+      "layer": 9,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 1e-06,
+        "東京都": 3e-06,
+        "大阪": 1e-06,
+        "京都": 3e-06,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": " capitals",
+          "prob": 0.0131
+        },
+        {
+          "token": "控股集团有限公司",
+          "prob": 0.0115
+        },
+        {
+          "token": "otas",
+          "prob": 0.009
+        }
+      ]
+    },
+    {
+      "layer": 10,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 1e-06,
+        "東京都": 3e-06,
+        "大阪": 1e-06,
+        "京都": 4e-06,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "otas",
+          "prob": 0.0464
+        },
+        {
+          "token": " ____",
+          "prob": 0.0117
+        },
+        {
+          "token": "́",
+          "prob": 0.011
+        }
+      ]
+    },
+    {
+      "layer": 11,
+      "attn_type": "full_attention",
+      "probs": {
+        "東京": 2e-06,
+        "東京都": 1e-06,
+        "大阪": 1e-06,
+        "京都": 2e-06,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "otas",
+          "prob": 0.0286
+        },
+        {
+          "token": "起源",
+          "prob": 0.0223
+        },
+        {
+          "token": " capitals",
+          "prob": 0.0093
+        }
+      ]
+    },
+    {
+      "layer": 12,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 1e-06,
+        "東京都": 1e-06,
+        "大阪": 1e-06,
+        "京都": 4e-06,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "otas",
+          "prob": 0.0175
+        },
+        {
+          "token": "<u",
+          "prob": 0.0069
+        },
+        {
+          "token": " ________",
+          "prob": 0.006
+        }
+      ]
+    },
+    {
+      "layer": 13,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 1e-06,
+        "東京都": 1e-06,
+        "大阪": 1e-06,
+        "京都": 2e-06,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "otas",
+          "prob": 0.0096
+        },
+        {
+          "token": "_________",
+          "prob": 0.0084
+        },
+        {
+          "token": "ありますか",
+          "prob": 0.0079
+        }
+      ]
+    },
+    {
+      "layer": 14,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.0,
+        "東京都": 1e-06,
+        "大阪": 0.0,
+        "京都": 1e-06,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": " always",
+          "prob": 0.0333
+        },
+        {
+          "token": "always",
+          "prob": 0.0229
+        },
+        {
+          "token": " دائماً",
+          "prob": 0.0115
+        }
+      ]
+    },
+    {
+      "layer": 15,
+      "attn_type": "full_attention",
+      "probs": {
+        "東京": 9e-06,
+        "東京都": 1.8e-05,
+        "大阪": 1e-06,
+        "京都": 6e-06,
+        "日本": 1e-06
+      },
+      "top3": [
+        {
+          "token": "年平均",
+          "prob": 0.0241
+        },
+        {
+          "token": "oleh",
+          "prob": 0.0069
+        },
+        {
+          "token": "...]",
+          "prob": 0.0065
+        }
+      ]
+    },
+    {
+      "layer": 16,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 1.5e-05,
+        "東京都": 1.9e-05,
+        "大阪": 0.0,
+        "京都": 1e-06,
+        "日本": 1e-06
+      },
+      "top3": [
+        {
+          "token": "年平均",
+          "prob": 0.019
+        },
+        {
+          "token": "位数",
+          "prob": 0.019
+        },
+        {
+          "token": " capitals",
+          "prob": 0.0131
+        }
+      ]
+    },
+    {
+      "layer": 17,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 1.3e-05,
+        "東京都": 4.8e-05,
+        "大阪": 1e-06,
+        "京都": 1e-06,
+        "日本": 3e-06
+      },
+      "top3": [
+        {
+          "token": "位数",
+          "prob": 0.0468
+        },
+        {
+          "token": "年平均",
+          "prob": 0.0267
+        },
+        {
+          "token": " capitals",
+          "prob": 0.0195
+        }
+      ]
+    },
+    {
+      "layer": 18,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 3.9e-05,
+        "東京都": 0.00011,
+        "大阪": 3e-06,
+        "京都": 6e-06,
+        "日本": 1.6e-05
+      },
+      "top3": [
+        {
+          "token": "位数",
+          "prob": 0.0367
+        },
+        {
+          "token": "什么地方",
+          "prob": 0.0072
+        },
+        {
+          "token": "位於",
+          "prob": 0.0053
+        }
+      ]
+    },
+    {
+      "layer": 19,
+      "attn_type": "full_attention",
+      "probs": {
+        "東京": 1.8e-05,
+        "東京都": 8.3e-05,
+        "大阪": 2e-06,
+        "京都": 4e-06,
+        "日本": 2e-06
+      },
+      "top3": [
+        {
+          "token": "位数",
+          "prob": 0.0391
+        },
+        {
+          "token": " capitals",
+          "prob": 0.0252
+        },
+        {
+          "token": "ありますか",
+          "prob": 0.0196
+        }
+      ]
+    },
+    {
+      "layer": 20,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.000488,
+        "東京都": 0.001413,
+        "大阪": 7.5e-05,
+        "京都": 0.000231,
+        "日本": 0.000405
+      },
+      "top3": [
+        {
+          "token": " capitals",
+          "prob": 0.0725
+        },
+        {
+          "token": "多大",
+          "prob": 0.0162
+        },
+        {
+          "token": "ありますか",
+          "prob": 0.0143
+        }
+      ]
+    },
+    {
+      "layer": 21,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.001283,
+        "東京都": 0.001754,
+        "大阪": 0.000185,
+        "京都": 0.000223,
+        "日本": 0.000731
+      },
+      "top3": [
+        {
+          "token": " capitals",
+          "prob": 0.0399
+        },
+        {
+          "token": "ありますか",
+          "prob": 0.0274
+        },
+        {
+          "token": "多大",
+          "prob": 0.0189
+        }
+      ]
+    },
+    {
+      "layer": 22,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.007857,
+        "東京都": 0.000828,
+        "大阪": 0.000535,
+        "京都": 0.000168,
+        "日本": 0.000645
+      },
+      "top3": [
+        {
+          "token": "常に",
+          "prob": 0.0242
+        },
+        {
+          "token": "なぜ",
+          "prob": 0.0188
+        },
+        {
+          "token": "どの",
+          "prob": 0.0188
+        }
+      ]
+    },
+    {
+      "layer": 23,
+      "attn_type": "full_attention",
+      "probs": {
+        "東京": 0.097316,
+        "東京都": 0.010919,
+        "大阪": 0.010257,
+        "京都": 0.003128,
+        "日本": 0.020399
+      },
+      "top3": [
+        {
+          "token": "、",
+          "prob": 0.206
+        },
+        {
+          "token": "東京",
+          "prob": 0.0973
+        },
+        {
+          "token": "「",
+          "prob": 0.0712
+        }
+      ]
+    }
+  ],
+  "logit_lens_chat": [
+    {
+      "layer": 0,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 1e-06,
+        "東京都": 0.0,
+        "大阪": 2e-06,
+        "京都": 0.0,
+        "日本": 2e-06
+      },
+      "top3": [
+        {
+          "token": "ivit",
+          "prob": 0.009
+        },
+        {
+          "token": " trajectories",
+          "prob": 0.009
+        },
+        {
+          "token": "+]",
+          "prob": 0.0048
+        }
+      ]
+    },
+    {
+      "layer": 1,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.0,
+        "東京都": 0.0,
+        "大阪": 0.0,
+        "京都": 0.0,
+        "日本": 3e-06
+      },
+      "top3": [
+        {
+          "token": "**",
+          "prob": 0.0239
+        },
+        {
+          "token": "vers",
+          "prob": 0.0224
+        },
+        {
+          "token": "级",
+          "prob": 0.0211
+        }
+      ]
+    },
+    {
+      "layer": 2,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.0,
+        "東京都": 0.0,
+        "大阪": 0.0,
+        "京都": 0.0,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "计算机系统",
+          "prob": 0.0255
+        },
+        {
+          "token": "лум",
+          "prob": 0.0128
+        },
+        {
+          "token": "styr",
+          "prob": 0.0113
+        }
+      ]
+    },
+    {
+      "layer": 3,
+      "attn_type": "full_attention",
+      "probs": {
+        "東京": 0.0,
+        "東京都": 0.0,
+        "大阪": 0.0,
+        "京都": 0.0,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "*”",
+          "prob": 0.0348
+        },
+        {
+          "token": ":]",
+          "prob": 0.0186
+        },
+        {
+          "token": "成果的",
+          "prob": 0.0175
+        }
+      ]
+    },
+    {
+      "layer": 4,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.0,
+        "東京都": 0.0,
+        "大阪": 1e-06,
+        "京都": 0.0,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "完成的",
+          "prob": 0.0144
+        },
+        {
+          "token": "image",
+          "prob": 0.0093
+        },
+        {
+          "token": " *“",
+          "prob": 0.0088
+        }
+      ]
+    },
+    {
+      "layer": 5,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.0,
+        "東京都": 0.0,
+        "大阪": 0.0,
+        "京都": 0.0,
+        "日本": 1e-06
+      },
+      "top3": [
+        {
+          "token": "�",
+          "prob": 0.052
+        },
+        {
+          "token": "‑",
+          "prob": 0.0204
+        },
+        {
+          "token": "  \n",
+          "prob": 0.0159
+        }
+      ]
+    },
+    {
+      "layer": 6,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.0,
+        "東京都": 0.0,
+        "大阪": 3e-06,
+        "京都": 0.0,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "�",
+          "prob": 0.0238
+        },
+        {
+          "token": " �",
+          "prob": 0.0197
+        },
+        {
+          "token": "  \n",
+          "prob": 0.0174
+        }
+      ]
+    },
+    {
+      "layer": 7,
+      "attn_type": "full_attention",
+      "probs": {
+        "東京": 0.0,
+        "東京都": 0.0,
+        "大阪": 1e-06,
+        "京都": 0.0,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "iaire",
+          "prob": 0.014
+        },
+        {
+          "token": " Glob",
+          "prob": 0.0132
+        },
+        {
+          "token": "首先需要",
+          "prob": 0.0109
+        }
+      ]
+    },
+    {
+      "layer": 8,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.0,
+        "東京都": 0.0,
+        "大阪": 0.0,
+        "京都": 0.0,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "once",
+          "prob": 0.0181
+        },
+        {
+          "token": "溜",
+          "prob": 0.015
+        },
+        {
+          "token": "度は",
+          "prob": 0.0132
+        }
+      ]
+    },
+    {
+      "layer": 9,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 1e-06,
+        "東京都": 0.0,
+        "大阪": 0.0,
+        "京都": 0.0,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "adá",
+          "prob": 0.0074
+        },
+        {
+          "token": "的確",
+          "prob": 0.0074
+        },
+        {
+          "token": " �",
+          "prob": 0.0035
+        }
+      ]
+    },
+    {
+      "layer": 10,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 2e-06,
+        "東京都": 0.0,
+        "大阪": 0.0,
+        "京都": 0.0,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "rather",
+          "prob": 0.0181
+        },
+        {
+          "token": "  \n\n",
+          "prob": 0.0141
+        },
+        {
+          "token": "мира",
+          "prob": 0.0117
+        }
+      ]
+    },
+    {
+      "layer": 11,
+      "attn_type": "full_attention",
+      "probs": {
+        "東京": 1e-06,
+        "東京都": 0.0,
+        "大阪": 0.0,
+        "京都": 0.0,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": " �",
+          "prob": 0.0166
+        },
+        {
+          "token": "мира",
+          "prob": 0.0094
+        },
+        {
+          "token": "意識",
+          "prob": 0.0083
+        }
+      ]
+    },
+    {
+      "layer": 12,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.0,
+        "東京都": 0.0,
+        "大阪": 0.0,
+        "京都": 0.0,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "bolo",
+          "prob": 0.0183
+        },
+        {
+          "token": "uously",
+          "prob": 0.0183
+        },
+        {
+          "token": "rody",
+          "prob": 0.0172
+        }
+      ]
+    },
+    {
+      "layer": 13,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 1e-06,
+        "東京都": 1e-06,
+        "大阪": 0.0,
+        "京都": 0.0,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "kuti",
+          "prob": 0.0402
+        },
+        {
+          "token": "мой",
+          "prob": 0.0115
+        },
+        {
+          "token": "uously",
+          "prob": 0.0115
+        }
+      ]
+    },
+    {
+      "layer": 14,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 1e-06,
+        "東京都": 2e-06,
+        "大阪": 0.0,
+        "京都": 0.0,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "arder",
+          "prob": 0.0122
+        },
+        {
+          "token": "即以",
+          "prob": 0.0074
+        },
+        {
+          "token": "�",
+          "prob": 0.0074
+        }
+      ]
+    },
+    {
+      "layer": 15,
+      "attn_type": "full_attention",
+      "probs": {
+        "東京": 1e-06,
+        "東京都": 1e-06,
+        "大阪": 0.0,
+        "京都": 0.0,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": "capital",
+          "prob": 0.02
+        },
+        {
+          "token": "ITER",
+          "prob": 0.0155
+        },
+        {
+          "token": "新建",
+          "prob": 0.0094
+        }
+      ]
+    },
+    {
+      "layer": 16,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 2.2e-05,
+        "東京都": 1.4e-05,
+        "大阪": 1e-06,
+        "京都": 5.5e-05,
+        "日本": 2e-06
+      },
+      "top3": [
+        {
+          "token": "人口的",
+          "prob": 0.0191
+        },
+        {
+          "token": " capitals",
+          "prob": 0.0131
+        },
+        {
+          "token": "ITER",
+          "prob": 0.0131
+        }
+      ]
+    },
+    {
+      "layer": 17,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.000108,
+        "東京都": 0.000118,
+        "大阪": 1.1e-05,
+        "京都": 0.000266,
+        "日本": 2.3e-05
+      },
+      "top3": [
+        {
+          "token": "ocate",
+          "prob": 0.0272
+        },
+        {
+          "token": "首都",
+          "prob": 0.0187
+        },
+        {
+          "token": "人口的",
+          "prob": 0.0128
+        }
+      ]
+    },
+    {
+      "layer": 18,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.00078,
+        "東京都": 0.000405,
+        "大阪": 6e-06,
+        "京都": 0.000185,
+        "日本": 1e-05
+      },
+      "top3": [
+        {
+          "token": "首都",
+          "prob": 0.0724
+        },
+        {
+          "token": " cities",
+          "prob": 0.0208
+        },
+        {
+          "token": "直辖市",
+          "prob": 0.0118
+        }
+      ]
+    },
+    {
+      "layer": 19,
+      "attn_type": "full_attention",
+      "probs": {
+        "東京": 0.000161,
+        "東京都": 0.000122,
+        "大阪": 2e-06,
+        "京都": 5.1e-05,
+        "日本": 0.0
+      },
+      "top3": [
+        {
+          "token": " capitals",
+          "prob": 0.1009
+        },
+        {
+          "token": "Capital",
+          "prob": 0.024
+        },
+        {
+          "token": " Capital",
+          "prob": 0.0211
+        }
+      ]
+    },
+    {
+      "layer": 20,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.008659,
+        "東京都": 0.008659,
+        "大阪": 0.000109,
+        "京都": 0.002811,
+        "日本": 0.000217
+      },
+      "top3": [
+        {
+          "token": " Tokio",
+          "prob": 0.4728
+        },
+        {
+          "token": "Tok",
+          "prob": 0.1123
+        },
+        {
+          "token": " Tokyo",
+          "prob": 0.053
+        }
+      ]
+    },
+    {
+      "layer": 21,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.022392,
+        "東京都": 0.008769,
+        "大阪": 0.000234,
+        "京都": 0.001957,
+        "日本": 0.000924
+      },
+      "top3": [
+        {
+          "token": " Tokio",
+          "prob": 0.6148
+        },
+        {
+          "token": "Tok",
+          "prob": 0.0832
+        },
+        {
+          "token": "东京",
+          "prob": 0.0393
+        }
+      ]
+    },
+    {
+      "layer": 22,
+      "attn_type": "linear_attention",
+      "probs": {
+        "東京": 0.241838,
+        "東京都": 0.03484,
+        "大阪": 0.00345,
+        "京都": 0.004161,
+        "日本": 0.000364
+      },
+      "top3": [
+        {
+          "token": "東京",
+          "prob": 0.2418
+        },
+        {
+          "token": " Tokio",
+          "prob": 0.1142
+        },
+        {
+          "token": "Tok",
+          "prob": 0.0348
+        }
+      ]
+    },
+    {
+      "layer": 23,
+      "attn_type": "full_attention",
+      "probs": {
+        "東京": 0.674956,
+        "東京都": 0.150603,
+        "大阪": 0.019147,
+        "京都": 0.009628,
+        "日本": 0.005153
+      },
+      "top3": [
+        {
+          "token": "東京",
+          "prob": 0.675
+        },
+        {
+          "token": "東京都",
+          "prob": 0.1506
+        },
+        {
+          "token": "大阪",
+          "prob": 0.0191
+        }
+      ]
+    }
+  ],
+  "causal_ablation_prefix": {
+    "prompt": "日本の首都は",
+    "target_token": "東京",
+    "target_id": 115197,
+    "base_prob": 0.097316,
+    "base_logit": 13.0625,
+    "mlp_ablation": [
+      {
+        "layer": 0,
+        "attn_type": "linear_attention",
+        "prob_after": 0.04246,
+        "prob_drop": 0.054856,
+        "logit_drop": 0.8125
+      },
+      {
+        "layer": 1,
+        "attn_type": "linear_attention",
+        "prob_after": 0.049738,
+        "prob_drop": 0.047578,
+        "logit_drop": 0.5
+      },
+      {
+        "layer": 2,
+        "attn_type": "linear_attention",
+        "prob_after": 0.005081,
+        "prob_drop": 0.092235,
+        "logit_drop": 2.9375
+      },
+      {
+        "layer": 3,
+        "attn_type": "full_attention",
+        "prob_after": 0.402899,
+        "prob_drop": -0.305583,
+        "logit_drop": -2.25
+      },
+      {
+        "layer": 4,
+        "attn_type": "linear_attention",
+        "prob_after": 0.060652,
+        "prob_drop": 0.036664,
+        "logit_drop": 0.4375
+      },
+      {
+        "layer": 5,
+        "attn_type": "linear_attention",
+        "prob_after": 0.066354,
+        "prob_drop": 0.030962,
+        "logit_drop": 0.5625
+      },
+      {
+        "layer": 6,
+        "attn_type": "linear_attention",
+        "prob_after": 0.034986,
+        "prob_drop": 0.06233,
+        "logit_drop": 1.125
+      },
+      {
+        "layer": 7,
+        "attn_type": "full_attention",
+        "prob_after": 0.051932,
+        "prob_drop": 0.045384,
+        "logit_drop": 0.6875
+      },
+      {
+        "layer": 8,
+        "attn_type": "linear_attention",
+        "prob_after": 0.063221,
+        "prob_drop": 0.034095,
+        "logit_drop": 0.375
+      },
+      {
+        "layer": 9,
+        "attn_type": "linear_attention",
+        "prob_after": 0.091854,
+        "prob_drop": 0.005462,
+        "logit_drop": -0.0625
+      },
+      {
+        "layer": 10,
+        "attn_type": "linear_attention",
+        "prob_after": 0.049628,
+        "prob_drop": 0.047688,
+        "logit_drop": 0.75
+      },
+      {
+        "layer": 11,
+        "attn_type": "full_attention",
+        "prob_after": 0.049235,
+        "prob_drop": 0.04808,
+        "logit_drop": 0.625
+      },
+      {
+        "layer": 12,
+        "attn_type": "linear_attention",
+        "prob_after": 0.12019,
+        "prob_drop": -0.022874,
+        "logit_drop": 0.0625
+      },
+      {
+        "layer": 13,
+        "attn_type": "linear_attention",
+        "prob_after": 0.105263,
+        "prob_drop": -0.007947,
+        "logit_drop": 0.0625
+      },
+      {
+        "layer": 14,
+        "attn_type": "linear_attention",
+        "prob_after": 0.072982,
+        "prob_drop": 0.024334,
+        "logit_drop": 0.5
+      },
+      {
+        "layer": 15,
+        "attn_type": "full_attention",
+        "prob_after": 0.128973,
+        "prob_drop": -0.031657,
+        "logit_drop": 0.0
+      },
+      {
+        "layer": 16,
+        "attn_type": "linear_attention",
+        "prob_after": 0.093573,
+        "prob_drop": 0.003743,
+        "logit_drop": 0.5
+      },
+      {
+        "layer": 17,
+        "attn_type": "linear_attention",
+        "prob_after": 0.053217,
+        "prob_drop": 0.044099,
+        "logit_drop": 0.75
+      },
+      {
+        "layer": 18,
+        "attn_type": "linear_attention",
+        "prob_after": 0.082752,
+        "prob_drop": 0.014564,
+        "logit_drop": 0.375
+      },
+      {
+        "layer": 19,
+        "attn_type": "full_attention",
+        "prob_after": 0.040769,
+        "prob_drop": 0.056547,
+        "logit_drop": 0.8125
+      },
+      {
+        "layer": 20,
+        "attn_type": "linear_attention",
+        "prob_after": 0.065333,
+        "prob_drop": 0.031983,
+        "logit_drop": 0.4375
+      },
+      {
+        "layer": 21,
+        "attn_type": "linear_attention",
+        "prob_after": 0.060807,
+        "prob_drop": 0.036509,
+        "logit_drop": 0.8125
+      },
+      {
+        "layer": 22,
+        "attn_type": "linear_attention",
+        "prob_after": 0.053433,
+        "prob_drop": 0.043883,
+        "logit_drop": 0.875
+      },
+      {
+        "layer": 23,
+        "attn_type": "full_attention",
+        "prob_after": 0.00258,
+        "prob_drop": 0.094736,
+        "logit_drop": 2.1875
+      }
+    ],
+    "attn_ablation": [
+      {
+        "layer": 0,
+        "attn_type": "linear_attention",
+        "prob_after": 8e-06,
+        "prob_drop": 0.097308,
+        "logit_drop": 10.5625
+      },
+      {
+        "layer": 1,
+        "attn_type": "linear_attention",
+        "prob_after": 0.029308,
+        "prob_drop": 0.068008,
+        "logit_drop": 1.0625
+      },
+      {
+        "layer": 2,
+        "attn_type": "linear_attention",
+        "prob_after": 0.248746,
+        "prob_drop": -0.15143,
+        "logit_drop": -1.3125
+      },
+      {
+        "layer": 3,
+        "attn_type": "full_attention",
+        "prob_after": 0.093454,
+        "prob_drop": 0.003862,
+        "logit_drop": 0.0
+      },
+      {
+        "layer": 4,
+        "attn_type": "linear_attention",
+        "prob_after": 0.081378,
+        "prob_drop": 0.015938,
+        "logit_drop": 0.1875
+      },
+      {
+        "layer": 5,
+        "attn_type": "linear_attention",
+        "prob_after": 0.038628,
+        "prob_drop": 0.058688,
+        "logit_drop": 0.9375
+      },
+      {
+        "layer": 6,
+        "attn_type": "linear_attention",
+        "prob_after": 0.179417,
+        "prob_drop": -0.082101,
+        "logit_drop": -0.75
+      },
+      {
+        "layer": 7,
+        "attn_type": "full_attention",
+        "prob_after": 0.412547,
+        "prob_drop": -0.315231,
+        "logit_drop": -2.375
+      },
+      {
+        "layer": 8,
+        "attn_type": "linear_attention",
+        "prob_after": 0.107762,
+        "prob_drop": -0.010446,
+        "logit_drop": -0.125
+      },
+      {
+        "layer": 9,
+        "attn_type": "linear_attention",
+        "prob_after": 0.163086,
+        "prob_drop": -0.06577,
+        "logit_drop": -0.5625
+      },
+      {
+        "layer": 10,
+        "attn_type": "linear_attention",
+        "prob_after": 0.130387,
+        "prob_drop": -0.033072,
+        "logit_drop": -0.3125
+      },
+      {
+        "layer": 11,
+        "attn_type": "full_attention",
+        "prob_after": 0.13692,
+        "prob_drop": -0.039604,
+        "logit_drop": -0.375
+      },
+      {
+        "layer": 12,
+        "attn_type": "linear_attention",
+        "prob_after": 0.046803,
+        "prob_drop": 0.050513,
+        "logit_drop": 0.5
+      },
+      {
+        "layer": 13,
+        "attn_type": "linear_attention",
+        "prob_after": 0.154604,
+        "prob_drop": -0.057289,
+        "logit_drop": -0.6875
+      },
+      {
+        "layer": 14,
+        "attn_type": "linear_attention",
+        "prob_after": 0.119094,
+        "prob_drop": -0.021778,
+        "logit_drop": -0.4375
+      },
+      {
+        "layer": 15,
+        "attn_type": "full_attention",
+        "prob_after": 0.107264,
+        "prob_drop": -0.009948,
+        "logit_drop": 0.0625
+      },
+      {
+        "layer": 16,
+        "attn_type": "linear_attention",
+        "prob_after": 0.07136,
+        "prob_drop": 0.025955,
+        "logit_drop": 0.5
+      },
+      {
+        "layer": 17,
+        "attn_type": "linear_attention",
+        "prob_after": 0.141698,
+        "prob_drop": -0.044382,
+        "logit_drop": -0.3125
+      },
+      {
+        "layer": 18,
+        "attn_type": "linear_attention",
+        "prob_after": 0.138054,
+        "prob_drop": -0.040738,
+        "logit_drop": -0.25
+      },
+      {
+        "layer": 19,
+        "attn_type": "full_attention",
+        "prob_after": 0.074258,
+        "prob_drop": 0.023058,
+        "logit_drop": 0.5
+      },
+      {
+        "layer": 20,
+        "attn_type": "linear_attention",
+        "prob_after": 0.031622,
+        "prob_drop": 0.065694,
+        "logit_drop": 1.5
+      },
+      {
+        "layer": 21,
+        "attn_type": "linear_attention",
+        "prob_after": 0.096354,
+        "prob_drop": 0.000962,
+        "logit_drop": 0.1875
+      },
+      {
+        "layer": 22,
+        "attn_type": "linear_attention",
+        "prob_after": 0.065507,
+        "prob_drop": 0.031809,
+        "logit_drop": 0.625
+      },
+      {
+        "layer": 23,
+        "attn_type": "full_attention",
+        "prob_after": 0.166374,
+        "prob_drop": -0.069058,
+        "logit_drop": 0.1875
+      }
+    ]
+  },
+  "causal_ablation_chat": {
+    "prompt": "<|im_start|>user\n日本の首都を一言で答えてください。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "target_token": "東京",
+    "target_id": 115197,
+    "base_prob": 0.674956,
+    "base_logit": 17.75,
+    "mlp_ablation": [
+      {
+        "layer": 0,
+        "attn_type": "linear_attention",
+        "prob_after": 0.306896,
+        "prob_drop": 0.368061,
+        "logit_drop": 1.875
+      },
+      {
+        "layer": 1,
+        "attn_type": "linear_attention",
+        "prob_after": 0.744092,
+        "prob_drop": -0.069135,
+        "logit_drop": 0.0
+      },
+      {
+        "layer": 2,
+        "attn_type": "linear_attention",
+        "prob_after": 0.122613,
+        "prob_drop": 0.552344,
+        "logit_drop": 3.0625
+      },
+      {
+        "layer": 3,
+        "attn_type": "full_attention",
+        "prob_after": 0.480134,
+        "prob_drop": 0.194823,
+        "logit_drop": 1.0
+      },
+      {
+        "layer": 4,
+        "attn_type": "linear_attention",
+        "prob_after": 0.034639,
+        "prob_drop": 0.640317,
+        "logit_drop": 4.0
+      },
+      {
+        "layer": 5,
+        "attn_type": "linear_attention",
+        "prob_after": 0.581565,
+        "prob_drop": 0.093391,
+        "logit_drop": 0.625
+      },
+      {
+        "layer": 6,
+        "attn_type": "linear_attention",
+        "prob_after": 0.35618,
+        "prob_drop": 0.318776,
+        "logit_drop": 1.75
+      },
+      {
+        "layer": 7,
+        "attn_type": "full_attention",
+        "prob_after": 0.527934,
+        "prob_drop": 0.147022,
+        "logit_drop": 0.625
+      },
+      {
+        "layer": 8,
+        "attn_type": "linear_attention",
+        "prob_after": 0.531273,
+        "prob_drop": 0.143684,
+        "logit_drop": 0.625
+      },
+      {
+        "layer": 9,
+        "attn_type": "linear_attention",
+        "prob_after": 0.262505,
+        "prob_drop": 0.412452,
+        "logit_drop": 1.5
+      },
+      {
+        "layer": 10,
+        "attn_type": "linear_attention",
+        "prob_after": 0.46144,
+        "prob_drop": 0.213517,
+        "logit_drop": 0.875
+      },
+      {
+        "layer": 11,
+        "attn_type": "full_attention",
+        "prob_after": 0.256947,
+        "prob_drop": 0.418009,
+        "logit_drop": 2.0
+      },
+      {
+        "layer": 12,
+        "attn_type": "linear_attention",
+        "prob_after": 0.454776,
+        "prob_drop": 0.220181,
+        "logit_drop": 1.125
+      },
+      {
+        "layer": 13,
+        "attn_type": "linear_attention",
+        "prob_after": 0.323642,
+        "prob_drop": 0.351314,
+        "logit_drop": 1.625
+      },
+      {
+        "layer": 14,
+        "attn_type": "linear_attention",
+        "prob_after": 0.423429,
+        "prob_drop": 0.251527,
+        "logit_drop": 1.5
+      },
+      {
+        "layer": 15,
+        "attn_type": "full_attention",
+        "prob_after": 0.525911,
+        "prob_drop": 0.149045,
+        "logit_drop": 0.875
+      },
+      {
+        "layer": 16,
+        "attn_type": "linear_attention",
+        "prob_after": 0.59109,
+        "prob_drop": 0.083867,
+        "logit_drop": 0.375
+      },
+      {
+        "layer": 17,
+        "attn_type": "linear_attention",
+        "prob_after": 0.638935,
+        "prob_drop": 0.036021,
+        "logit_drop": 0.5
+      },
+      {
+        "layer": 18,
+        "attn_type": "linear_attention",
+        "prob_after": 0.616483,
+        "prob_drop": 0.058473,
+        "logit_drop": 0.75
+      },
+      {
+        "layer": 19,
+        "attn_type": "full_attention",
+        "prob_after": 0.498996,
+        "prob_drop": 0.17596,
+        "logit_drop": 1.8125
+      },
+      {
+        "layer": 20,
+        "attn_type": "linear_attention",
+        "prob_after": 0.801297,
+        "prob_drop": -0.126341,
+        "logit_drop": -0.625
+      },
+      {
+        "layer": 21,
+        "attn_type": "linear_attention",
+        "prob_after": 0.643315,
+        "prob_drop": 0.031642,
+        "logit_drop": 0.0
+      },
+      {
+        "layer": 22,
+        "attn_type": "linear_attention",
+        "prob_after": 0.605271,
+        "prob_drop": 0.069686,
+        "logit_drop": 0.5
+      },
+      {
+        "layer": 23,
+        "attn_type": "full_attention",
+        "prob_after": 0.478842,
+        "prob_drop": 0.196114,
+        "logit_drop": 2.1875
+      }
+    ],
+    "attn_ablation": [
+      {
+        "layer": 0,
+        "attn_type": "linear_attention",
+        "prob_after": 5.5e-05,
+        "prob_drop": 0.674902,
+        "logit_drop": 12.7812
+      },
+      {
+        "layer": 1,
+        "attn_type": "linear_attention",
+        "prob_after": 0.340684,
+        "prob_drop": 0.334272,
+        "logit_drop": 1.5
+      },
+      {
+        "layer": 2,
+        "attn_type": "linear_attention",
+        "prob_after": 0.142391,
+        "prob_drop": 0.532565,
+        "logit_drop": 3.9375
+      },
+      {
+        "layer": 3,
+        "attn_type": "full_attention",
+        "prob_after": 0.404814,
+        "prob_drop": 0.270142,
+        "logit_drop": 1.25
+      },
+      {
+        "layer": 4,
+        "attn_type": "linear_attention",
+        "prob_after": 0.562888,
+        "prob_drop": 0.112068,
+        "logit_drop": 1.125
+      },
+      {
+        "layer": 5,
+        "attn_type": "linear_attention",
+        "prob_after": 0.647789,
+        "prob_drop": 0.027167,
+        "logit_drop": 1.0
+      },
+      {
+        "layer": 6,
+        "attn_type": "linear_attention",
+        "prob_after": 0.503868,
+        "prob_drop": 0.171088,
+        "logit_drop": 1.0
+      },
+      {
+        "layer": 7,
+        "attn_type": "full_attention",
+        "prob_after": 0.419892,
+        "prob_drop": 0.255065,
+        "logit_drop": 0.75
+      },
+      {
+        "layer": 8,
+        "attn_type": "linear_attention",
+        "prob_after": 0.529145,
+        "prob_drop": 0.145812,
+        "logit_drop": 0.625
+      },
+      {
+        "layer": 9,
+        "attn_type": "linear_attention",
+        "prob_after": 0.572809,
+        "prob_drop": 0.102147,
+        "logit_drop": 0.375
+      },
+      {
+        "layer": 10,
+        "attn_type": "linear_attention",
+        "prob_after": 0.070238,
+        "prob_drop": 0.604719,
+        "logit_drop": 3.0625
+      },
+      {
+        "layer": 11,
+        "attn_type": "full_attention",
+        "prob_after": 0.157221,
+        "prob_drop": 0.517736,
+        "logit_drop": 2.6875
+      },
+      {
+        "layer": 12,
+        "attn_type": "linear_attention",
+        "prob_after": 0.612191,
+        "prob_drop": 0.062765,
+        "logit_drop": 0.5
+      },
+      {
+        "layer": 13,
+        "attn_type": "linear_attention",
+        "prob_after": 0.682899,
+        "prob_drop": -0.007942,
+        "logit_drop": -0.25
+      },
+      {
+        "layer": 14,
+        "attn_type": "linear_attention",
+        "prob_after": 0.729552,
+        "prob_drop": -0.054596,
+        "logit_drop": -0.25
+      },
+      {
+        "layer": 15,
+        "attn_type": "full_attention",
+        "prob_after": 0.545247,
+        "prob_drop": 0.12971,
+        "logit_drop": -0.125
+      },
+      {
+        "layer": 16,
+        "attn_type": "linear_attention",
+        "prob_after": 0.487305,
+        "prob_drop": 0.187652,
+        "logit_drop": 1.0
+      },
+      {
+        "layer": 17,
+        "attn_type": "linear_attention",
+        "prob_after": 0.668097,
+        "prob_drop": 0.006859,
+        "logit_drop": 0.375
+      },
+      {
+        "layer": 18,
+        "attn_type": "linear_attention",
+        "prob_after": 0.696185,
+        "prob_drop": -0.021229,
+        "logit_drop": 0.5
+      },
+      {
+        "layer": 19,
+        "attn_type": "full_attention",
+        "prob_after": 0.596737,
+        "prob_drop": 0.078219,
+        "logit_drop": 0.5
+      },
+      {
+        "layer": 20,
+        "attn_type": "linear_attention",
+        "prob_after": 0.277446,
+        "prob_drop": 0.397511,
+        "logit_drop": 2.6875
+      },
+      {
+        "layer": 21,
+        "attn_type": "linear_attention",
+        "prob_after": 0.568391,
+        "prob_drop": 0.106566,
+        "logit_drop": 0.875
+      },
+      {
+        "layer": 22,
+        "attn_type": "linear_attention",
+        "prob_after": 0.522199,
+        "prob_drop": 0.152757,
+        "logit_drop": 1.125
+      },
+      {
+        "layer": 23,
+        "attn_type": "full_attention",
+        "prob_after": 0.593399,
+        "prob_drop": 0.081557,
+        "logit_drop": 1.0
+      }
+    ]
+  },
+  "top_mlp_prefix": [
+    {
+      "layer": 2,
+      "attn_type": "linear_attention",
+      "prob_after": 0.005081,
+      "prob_drop": 0.092235,
+      "logit_drop": 2.9375
+    },
+    {
+      "layer": 23,
+      "attn_type": "full_attention",
+      "prob_after": 0.00258,
+      "prob_drop": 0.094736,
+      "logit_drop": 2.1875
+    },
+    {
+      "layer": 6,
+      "attn_type": "linear_attention",
+      "prob_after": 0.034986,
+      "prob_drop": 0.06233,
+      "logit_drop": 1.125
+    },
+    {
+      "layer": 22,
+      "attn_type": "linear_attention",
+      "prob_after": 0.053433,
+      "prob_drop": 0.043883,
+      "logit_drop": 0.875
+    },
+    {
+      "layer": 0,
+      "attn_type": "linear_attention",
+      "prob_after": 0.04246,
+      "prob_drop": 0.054856,
+      "logit_drop": 0.8125
+    },
+    {
+      "layer": 19,
+      "attn_type": "full_attention",
+      "prob_after": 0.040769,
+      "prob_drop": 0.056547,
+      "logit_drop": 0.8125
+    },
+    {
+      "layer": 21,
+      "attn_type": "linear_attention",
+      "prob_after": 0.060807,
+      "prob_drop": 0.036509,
+      "logit_drop": 0.8125
+    },
+    {
+      "layer": 10,
+      "attn_type": "linear_attention",
+      "prob_after": 0.049628,
+      "prob_drop": 0.047688,
+      "logit_drop": 0.75
+    }
+  ],
+  "top_mlp_chat": [
+    {
+      "layer": 4,
+      "attn_type": "linear_attention",
+      "prob_after": 0.034639,
+      "prob_drop": 0.640317,
+      "logit_drop": 4.0
+    },
+    {
+      "layer": 2,
+      "attn_type": "linear_attention",
+      "prob_after": 0.122613,
+      "prob_drop": 0.552344,
+      "logit_drop": 3.0625
+    },
+    {
+      "layer": 23,
+      "attn_type": "full_attention",
+      "prob_after": 0.478842,
+      "prob_drop": 0.196114,
+      "logit_drop": 2.1875
+    },
+    {
+      "layer": 11,
+      "attn_type": "full_attention",
+      "prob_after": 0.256947,
+      "prob_drop": 0.418009,
+      "logit_drop": 2.0
+    },
+    {
+      "layer": 0,
+      "attn_type": "linear_attention",
+      "prob_after": 0.306896,
+      "prob_drop": 0.368061,
+      "logit_drop": 1.875
+    },
+    {
+      "layer": 19,
+      "attn_type": "full_attention",
+      "prob_after": 0.498996,
+      "prob_drop": 0.17596,
+      "logit_drop": 1.8125
+    },
+    {
+      "layer": 6,
+      "attn_type": "linear_attention",
+      "prob_after": 0.35618,
+      "prob_drop": 0.318776,
+      "logit_drop": 1.75
+    },
+    {
+      "layer": 13,
+      "attn_type": "linear_attention",
+      "prob_after": 0.323642,
+      "prob_drop": 0.351314,
+      "logit_drop": 1.625
+    }
+  ]
+}
